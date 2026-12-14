@@ -53,7 +53,7 @@ Generative engines are now a discovery surface alongside classic search, and Dat
 - Platforms overlap little in their citations, so each engine must be tracked separately.
 - Practitioner evidence (GEO paper, Ahrefs) shows quotations, statistics, cited sources, YouTube mentions, and branded web mentions correlate with AI visibility far more than backlinks; keyword stuffing does not transfer. See [[cap-geo-ai-search-optimization]].
 - ChatGPT web answers lean on Bing's index and Perplexity leans heavily on community discourse (Reddit), so the underlying source mix differs sharply per engine.
-- DataForSEO is raw infrastructure, not a SaaS dashboard, so prompt design, scoring logic, and share-of-voice math are the caller's responsibility; finished trackers (Profound, Peec, Otterly) sit in a complementary category.
+- DataForSEO is raw infrastructure, not a SaaS dashboard, so prompt design, scoring logic, and share-of-voice math are the caller's responsibility.
 
 ## Related
 - [[cap-ai-optimization-api]]
