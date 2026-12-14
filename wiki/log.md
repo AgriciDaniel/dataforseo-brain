@@ -18,6 +18,7 @@ Removed the pages that compared DataForSEO with other SEO data vendors or pointe
 - **Deleted:** the vendor comparison decision, the when-not-to-use decision, and the three competitor entity notes.
 - **Reworded:** index-size and pricing lines in [[ent-dataforseo]], [[cap-backlinks-api]], [[cap-backlinks-bulk-metrics]], [[cap-data-collection-methodology]], [[ent-clickstream-data]], [[ent-google-ads-keyword-planner]], [[dec-cost-control-strategy]] and [[overview]] now describe DataForSEO on its own terms (about 1.96T live backlinks, pay-as-you-go).
 - **Navigation:** [[index]], the folder maps, [[DataForSEO Brain Home]], the platform map canvas and the page registry no longer list the removed notes.
+- **Research pack:** removed 12 uncited sources about other SEO data vendors; [[research-pack-2026-06-26]] now holds 92 dated citations.
 
 ## 2026-07-08 - Backlinks + LLM Mentions pay-as-you-go correction
 Corrected the cross-cutting brain state after DataForSEO's 2026-07-01 pricing update moved all endpoints to pay-as-you-go and cancelled the Backlinks and LLM Mentions monthly commitments.

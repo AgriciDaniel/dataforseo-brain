@@ -23,6 +23,6 @@ DataForSEO API: endpoints, parameters, request lifecycle, costs, and adapters.
 | Keyword volume across all tools derives from Google Ads buckets; tool-to-tool variance 30-200% | https://www.searchenginejournal.com/ | 2026-06-26 | medium | treat as relative |
 | DataForSEO has an official 10-module MCP server for agent integration | https://github.com/dataforseo/mcp-server-typescript | 2026-06-26 | high | agent-native |
 
-## Where DataForSEO wins / loses
-- Wins: cost at scale, breadth (12 modules), raw structured data, 2000 req/min throughput, no UI tax, agent-native MCP, dedicated AI Optimization (GEO) endpoints.
-- Loses: no dashboard (raw JSON requires engineering), default keyword volume is Google-Ads-average unless clickstream-refined, a live backlink index of about 1.96T links, the Live-queue cost premium is easy to trigger accidentally.
+## DataForSEO strengths and limits
+- Strengths: low per-request cost at scale, breadth (12 modules), raw structured data, high request throughput, no seat fees, agent-native MCP, dedicated AI Optimization (GEO) endpoints.
+- Limits: no dashboard (raw JSON requires engineering), default keyword volume is Google-Ads-average unless clickstream-refined, the Live-queue cost premium is easy to trigger accidentally. The live backlink index is about 1.96T links; check that depth fits link-led deliverables.

@@ -10,7 +10,7 @@ tags: [dataforseo, sources, research-pack, citations]
 
 # DataForSEO Brain - Research Pack (2026-06-26)
 
-> 104 dated citations backing every claim in this brain. Official DataForSEO v3 documentation (live-verified 2026-06-26) plus trustworthy external sources (vendor docs, SEO publications, primary research, GitHub). See `.raw/sources/dataforseo-research/` for the full per-endpoint capture and `_cost-log.json` for the live test ledger.
+> 92 dated citations backing every claim in this brain. Official DataForSEO v3 documentation (live-verified 2026-06-26) plus trustworthy external sources (vendor docs, SEO publications, primary research, GitHub). See `.raw/sources/dataforseo-research/` for the full per-endpoint capture and `_cost-log.json` for the live test ledger.
 
 ## Official DataForSEO v3 documentation
 
@@ -89,14 +89,13 @@ tags: [dataforseo, sources, research-pack, citations]
 - [Appendix - Rate Limits](https://docs.dataforseo.com/v3/appendix/errors/) - retrieved 2026-06-26
 - [Appendix - User Data (balance, limits, money, price)](https://docs.dataforseo.com/v3/appendix/user_data/) - retrieved 2026-06-26
 
-## External, competitive, and primary sources
+## External and primary sources
 
 - [arXiv:2311.09735](https://arxiv.org/abs/2311.09735) - retrieved 2026-06-26
 - [Search Engine Land, 2026-02-11](https://searchengineland.com/what-is-generative-engine-optimization-geo-444418) - retrieved 2026-06-26
 - [Ahrefs, "Top Brand Visibility Factors...," 2025-12-12](https://ahrefs.com/blog/ai-brand-visibility-correlations/) - retrieved 2026-06-26
 - [Google Search Central, "Optimizing for Google's AI features"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) - retrieved 2026-06-26
 - [Ahrefs, "Update: 38% of AI Overview Citations...," 2026-03-02](https://ahrefs.com/blog/ai-overview-citations-top-10/) - retrieved 2026-06-26
-- [Profound, "AI Platform Citation Patterns," 2025-06-05, updated 2025-08](https://www.tryprofound.com/blog/ai-platform-citation-patterns) - retrieved 2026-06-26
 - [AirOps, "Tracking LLM Brand Citations," 2026-01-15, updated 2026-06-11](https://www.airops.com/blog/llm-brand-citation-tracking) - retrieved 2026-06-26
 - [Conbersa, "AEO Monitoring Tools Compared," 2026-06](https://www.conbersa.ai/learn/aeo-monitoring-tools-compared) - retrieved 2026-06-26
 - [DataForSEO, "AI Optimization Data API"](https://dataforseo.com/apis/ai-optimization-api) - retrieved 2026-06-26
@@ -106,20 +105,9 @@ tags: [dataforseo, sources, research-pack, citations]
 - [DataForSEO Our Data, live counters](https://dataforseo.com/our-data) - retrieved 2026-06-26
 - [DataForSEO Backlinks API](https://dataforseo.com/apis/backlinks-api) - retrieved 2026-06-26
 - [OnlySearch - where SEO tools get their data](https://onlysearch.ai/blog/competitive-intel-data-sources) - retrieved 2026-06-26
-- [DataForSEO Backlinks API comparison](https://dataforseo.com/blog/backlink-api-comparison-dataforseo-ahrefs-semrush) - retrieved 2026-06-26
-- [How Ahrefs gets its data](https://shahidshahmiri.com/how-does-ahrefs-get-its-data/) - retrieved 2026-06-26
-- [Ahrefs Big Data](https://ahrefs.com/big-data) - retrieved 2026-06-26
-- [How Ahrefs counts links](https://ahrefs.com/blog/how-ahrefs-counts-links/) - retrieved 2026-06-26
-- [Semrush Data & Metrics KB](https://www.semrush.com/kb/997-semrush-data) - retrieved 2026-06-26
-- [Where Semrush gets its data](https://bloggerspassion.com/semrush-data-sources/) - retrieved 2026-06-26
-- [Moz Link Explorer review/index](https://www.marketingmonk.so/products/moz-link-explorer) - retrieved 2026-06-26
-- [Moz OSE/Link Explorer index](https://www.vizion.com/blog/moz-ose-updates-you-should-know-about/) - retrieved 2026-06-26
-- [Moz DA methodology](https://pryard.com/moz-da/) - retrieved 2026-06-26
-- [SerpApi - Google Search API](https://serpapi.com/) - retrieved 2026-06-26
 - [DataForSEO Search Volume methodology](https://dataforseo.com/blog/dataforseo-search-volume-precision-in-our-apis) - retrieved 2026-06-26
 - [Clickstream Data API](https://dataforseo.com/apis/clickstream-data-api) - retrieved 2026-06-26
 - [G2 DataForSEO reviews](https://www.g2.com/products/dataforseo/reviews) - retrieved 2026-06-26
-- [Ahrefs - how accurate is search volume](https://help.ahrefs.com/en/articles/72571-how-accurate-is-keyword-search-volume-in-ahrefs) - retrieved 2026-06-26
 - [Keyword volume: Google vs Semrush vs Ahrefs](https://www.practicalecommerce.com/keyword-volume-google-vs-semrush-vs-ahrefs) - retrieved 2026-06-26
 
 ## Related

@@ -60,8 +60,8 @@ Every module has a capability concept note, raw endpoint docs, and (where access
 Full ledger: `.raw/sources/dataforseo-research/_cost-log.json`; 2026-07-08 Backlinks and LLM Mentions re-probe ledger: `.raw/sources/dataforseo-research/_cost-log-2026-07-08-reprobe.json`. Strategy: [[dec-cost-control-strategy]].
 
 ## Substance-gate status (targets the audit enforces)
-- Wiki notes: 68 content notes + hubs, every note >= 80 lines and >= 8 wikilinks. Gate: avg >= 80 lines, >= 8 links.
-- Research pack: [[research-pack-2026-06-26]] with 104 dated citations. Gate: >= 60.
+- Wiki notes: 63 content notes + hubs, avg 83 lines, every note >= 8 wikilinks. Gate: avg >= 80 lines, >= 8 links.
+- Research pack: [[research-pack-2026-06-26]] with 92 dated citations. Gate: >= 60.
 - Sources ledger: 13 official/vendor sources, refresh_due 2026-07-26. Gate: >= 2 official.
 
 ## Navigation

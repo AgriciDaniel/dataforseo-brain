@@ -34,8 +34,8 @@ DataForSEO is a programmatic data provider, not a dashboard SaaS. It runs its ow
 
 ## Pricing philosophy
 - Pure pay-as-you-go: deposit and pay per request/result, no seats. $50 minimum deposit; $1 free credit at signup usable for an unlimited period.
-- Cheapest-at-scale positioning: Standard-Normal Google SERP at $0.0006 (~$600 per 1M SERPs); Live at $0.002 (~$2,000 per 1M).
-- 2,000 requests/minute rate limit ([[cap-rate-limits-throughput]]), materially higher than incumbents.
+- Pricing at scale: Standard-Normal Google SERP at $0.0006 (~$600 per 1M SERPs); Live at $0.002 (~$2,000 per 1M).
+- 2,000 requests/minute rate limit ([[cap-rate-limits-throughput]]).
 - See [[cap-queue-priority-cost-model]] for the per-result vs per-request billing model and the `cost` field.
 
 ## Trust / adoption

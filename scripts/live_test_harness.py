@@ -40,7 +40,7 @@ TESTS = [
     ("labs", "google-serp-competitors", "POST", "/v3/dataforseo_labs/google/serp_competitors/live", {"keywords": ["seo tools"], "location_code": US, "language_code": EN, "limit": 5}),
     ("labs", "google-competitors-domain", "POST", "/v3/dataforseo_labs/google/competitors_domain/live", {"target": "dataforseo.com", "location_code": US, "language_code": EN, "limit": 5}),
     ("labs", "google-domain-rank-overview", "POST", "/v3/dataforseo_labs/google/domain_rank_overview/live", {"target": "dataforseo.com", "location_code": US, "language_code": EN}),
-    ("labs", "google-domain-intersection", "POST", "/v3/dataforseo_labs/google/domain_intersection/live", {"target1": "dataforseo.com", "target2": "ahrefs.com", "location_code": US, "language_code": EN, "limit": 5}),
+    ("labs", "google-domain-intersection", "POST", "/v3/dataforseo_labs/google/domain_intersection/live", {"target1": "dataforseo.com", "target2": "searchengineland.com", "location_code": US, "language_code": EN, "limit": 5}),
     ("labs", "google-relevant-pages", "POST", "/v3/dataforseo_labs/google/relevant_pages/live", {"target": "dataforseo.com", "location_code": US, "language_code": EN, "limit": 5}),
     ("labs", "google-categories-for-domain", "POST", "/v3/dataforseo_labs/google/categories_for_domain/live", {"target": "dataforseo.com", "language_code": EN, "limit": 5}),
     ("labs", "google-top-searches", "POST", "/v3/dataforseo_labs/google/top_searches/live", {"location_code": US, "language_code": EN, "limit": 5}),
