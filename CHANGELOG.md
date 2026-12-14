@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Removed the vendor comparison material: the DataForSEO vs other vendors decision page, the when-not-to-use page, the competitor entity notes and the competitor positioning table in `references/market-research.md`.
+- Reworded the remaining notes to describe DataForSEO on its own terms (about 1.96T live backlinks, pay-as-you-go pricing) and dropped third-party price comparisons.
+- Updated the index, folder maps, Home hub, platform map canvas, page registry and README counts (5 entity notes, 5 decision notes, 71 notes).
+
 ## 1.0.2 - 2026-07-08
 
 - Corrected Backlinks and LLM Mentions access: DataForSEO moved both to pay-as-you-go on 2026-07-01 and removed the $100/mo minimums.

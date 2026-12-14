@@ -12,6 +12,13 @@ tags: [dataforseo, log, changelog]
 
 > Append-only; newest on top. Hub: [[index|Master Index]].
 
+## 2026-12-14 - Vendor comparison content removed
+Removed the pages that compared DataForSEO with other SEO data vendors or pointed readers to them.
+
+- **Deleted:** the vendor comparison decision, the when-not-to-use decision, and the three competitor entity notes.
+- **Reworded:** index-size and pricing lines in [[ent-dataforseo]], [[cap-backlinks-api]], [[cap-backlinks-bulk-metrics]], [[cap-data-collection-methodology]], [[ent-clickstream-data]], [[ent-google-ads-keyword-planner]], [[dec-cost-control-strategy]] and [[overview]] now describe DataForSEO on its own terms (about 1.96T live backlinks, pay-as-you-go).
+- **Navigation:** [[index]], the folder maps, [[DataForSEO Brain Home]], the platform map canvas and the page registry no longer list the removed notes.
+
 ## 2026-07-08 - Backlinks + LLM Mentions pay-as-you-go correction
 Corrected the cross-cutting brain state after DataForSEO's 2026-07-01 pricing update moved all endpoints to pay-as-you-go and cancelled the Backlinks and LLM Mentions monthly commitments.
 
@@ -38,7 +45,7 @@ Built the brain as an orchestrated run: a watcher thread plus parallel secretari
   See [[cap-queue-priority-cost-model]] and `_cost-log.json`.
 - **Research:** four fact-checked reports (competitive/market, AI-GEO practice, cost-and-lifecycle,
   MCP-and-integration) with ~86 trustworthy external sources, feeding
-  [[dec-dataforseo-vs-ahrefs-semrush-moz]], [[cap-geo-ai-search-optimization]], and [[dec-cost-control-strategy]].
+  the vendor comparison note (removed 2026-12-14), [[cap-geo-ai-search-optimization]], and [[dec-cost-control-strategy]].
 - **Synthesis:** 68 content notes across [[concepts/_index|concepts]], [[platforms/_index|platforms]],
   [[entities/_index|entities]], [[flows/_index|flows]], and [[decisions/_index|decisions]],
   every note >= 80 lines and >= 8 wikilinks, every claim traced to [[research-pack-2026-06-26|the research pack]].
