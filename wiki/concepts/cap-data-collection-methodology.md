@@ -41,19 +41,19 @@ DataForSEO is an API-first data provider that runs its own collection infrastruc
 Live SERP/Keywords cost more and are fresher; Labs/Databases are pre-indexed and cheaper (Labs "is not a scraper" - it queries a pre-computed database of 8B+ keywords). Practitioner estimates put routing non-fresh queries to Labs at ~60-70% cheaper (third-party estimate, not official). Update cycles: SERP/app listings every 60 and 90 days; keyword data monthly; historical SERP snapshots from Aug 2021; historical keyword data from 2019. See [[cap-queue-priority-cost-model]] and [[dec-labs-vs-live-apis]].
 
 ## When to use / how it fits
-Use this to judge data freshness and accuracy when choosing endpoints in [[dec-which-api-for-which-job]] and [[dec-dataforseo-vs-ahrefs-semrush-moz]]. It explains the volume choices in [[play-keyword-research-workflow]] and the lineage behind [[cap-keywords-data-api]] and [[cap-backlinks-api]].
+Use this to judge data freshness and accuracy when choosing endpoints in [[dec-which-api-for-which-job]]. It explains the volume choices in [[play-keyword-research-workflow]] and the lineage behind [[cap-keywords-data-api]] and [[cap-backlinks-api]].
 
 ## Gotchas / limits
 - Default plain search volume mirrors Google Keyword Planner averages unless you opt into the clickstream-refined endpoint.
 - Tool-to-tool volume discrepancies commonly run 30%-200% because clickstream panels are samples, not censuses - treat volumes as relative indicators.
-- DataForSEO's backlink/keyword index is smaller than Ahrefs (35T) / Semrush (43T) backlinks; link-depth-critical work may still favor those. See [[ent-ahrefs]], [[ent-semrush]].
+- DataForSEO's live backlink index is about 1.96T links; check that depth fits link-critical work.
 - Upstream Google Ads bucketing (~80 logarithmic values) is the root cause the DataForSEO Search Volume metric tries to break. See [[ent-google-ads-keyword-planner]].
 
 - Default plain search volume mirrors Google Keyword Planner averages unless clickstream refinement is enabled. See [[ent-google-ads-keyword-planner]].
 - DataForSEO Search Volume re-distributes Google Ads buckets using Bing Ads or clickstream counts. See [[cap-trends-and-clickstream]].
 - Tool-to-tool volume discrepancies commonly run 30%-200% because clickstream panels are samples, not censuses.
 - The backlink crawler runs continuously, feeding the Backlinks API index. See [[cap-backlinks-api]].
-- DataForSEO's backlink/keyword index is smaller than Ahrefs (35T) and Semrush (43T). See [[ent-ahrefs]] and [[ent-semrush]].
+- DataForSEO's live backlink index is about 1.96T links (Our Data counter, 2026-06-26). See [[ent-dataforseo]].
 - Live SERP/Keywords are fresher and costlier; Labs/Databases are pre-indexed and cheaper. See [[dec-labs-vs-live-apis]].
 - Update cycles: SERP/app listings every 60 and 90 days; keyword data monthly. See [[cap-databases]].
 - Historical SERP snapshots start Aug 2021; historical keyword data from 2019.
@@ -71,7 +71,6 @@ Use this to judge data freshness and accuracy when choosing endpoints in [[dec-w
 - [[ent-dataforseo]]
 - [[ent-clickstream-data]]
 - [[ent-google-ads-keyword-planner]]
-- [[dec-dataforseo-vs-ahrefs-semrush-moz]]
 - [[dec-labs-vs-live-apis]]
 
 ## Sources

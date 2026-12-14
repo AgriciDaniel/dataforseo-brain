@@ -30,8 +30,8 @@ Clickstream data is anonymized real-user browsing/search behavior collected from
 - Setting `include_clickstream_data: true` on Labs endpoints multiplies request cost by 2.
 - This is why clickstream refinement is an opt-in, deliberate choice rather than a default - see [[dec-cost-control-strategy]].
 
-## How the panels compare across vendors
-- DataForSEO uses its own plus partner panels; [[ent-ahrefs]] leans on third-party clickstream panels; [[ent-semrush]] runs a panel of ~200 million devices; [[ent-moz]] uses clickstream-adjusted ranges.
+## Panels are samples
+- DataForSEO uses its own plus partner clickstream panels.
 - Because clickstream panels are samples, not censuses, no provider is "correct" in absolute terms - figures are best used as relative indicators.
 
 ## When to use / how it fits
@@ -65,8 +65,6 @@ Clickstream data is anonymized real-user browsing/search behavior collected from
 - [[entities/_index]]
 - [[ent-dataforseo]]
 - [[ent-google-ads-keyword-planner]]
-- [[ent-semrush]]
-- [[ent-ahrefs]]
 - [[cap-trends-and-clickstream]]
 - [[cap-keywords-data-api]]
 - [[cap-labs-keyword-research]]
@@ -76,5 +74,3 @@ Clickstream data is anonymized real-user browsing/search behavior collected from
 - DataForSEO - Clickstream Data API - https://dataforseo.com/apis/clickstream-data-api - retrieved 2026-06-26
 - DataForSEO - Search Volume precision methodology - https://dataforseo.com/blog/dataforseo-search-volume-precision-in-our-apis - retrieved 2026-06-26
 - DataForSEO Labs - Google overview (clickstream double-charge) - https://docs.dataforseo.com/v3/dataforseo_labs-google-overview/ - retrieved 2026-06-26
-- BloggersPassion - Where does Semrush get its data (2026) - https://bloggerspassion.com/semrush-data-sources/ - retrieved 2026-06-26
-- Practical Ecommerce - Keyword Volume: Google vs Semrush vs Ahrefs - https://www.practicalecommerce.com/keyword-volume-google-vs-semrush-vs-ahrefs - retrieved 2026-06-26
