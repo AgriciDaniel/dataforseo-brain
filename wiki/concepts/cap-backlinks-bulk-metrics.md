@@ -55,7 +55,7 @@ A typical sequence is: run `bulk_ranks` and `bulk_spam_score` across the full ca
 - The 1000-target cap is per call, but `bulk_pages_summary` additionally caps at 100 distinct domains even when 1000 items are submitted.
 - New/lost windows cannot exceed 365 days; the default lookback is 30 days.
 - No subscription gate remains; bulk endpoints are usable on pay-as-you-go accounts.
-- Metrics are DataForSEO model estimates; benchmark against [[ent-ahrefs]] and [[ent-semrush]] before treating thresholds as absolute.
+- Metrics are DataForSEO model estimates; validate thresholds on your own sample before treating them as absolute.
 - `rank_scale` defaults differ from what a dashboard might show; set `one_hundred` or `one_thousand` explicitly so scores are comparable across runs.
 - Bulk endpoints return one summary row per target, not the underlying links, so a target flagged by `bulk_spam_score` still needs the per-target `backlinks` endpoint to see which links drive the score.
 
@@ -65,8 +65,6 @@ A typical sequence is: run `bulk_ranks` and `bulk_spam_score` across the full ca
 - [[cap-labs-competitor-research]]
 - [[cap-platform-architecture]]
 - [[cap-queue-priority-cost-model]]
-- [[ent-ahrefs]]
-- [[ent-semrush]]
 - [[play-backlink-audit]]
 - [[play-cost-optimized-pipeline]]
 - [[dec-cost-control-strategy]]

@@ -21,7 +21,7 @@ DataForSEO v3 API mastery - 12 modules and ~200+ endpoints (SERP, Keywords Data,
 - API capability map and endpoint reference
 - Request-lifecycle and cost-control playbooks
 - Workflow pipelines (rank tracking, keyword research, backlink audit, site audit, local SEO, AI visibility, e-commerce)
-- Decision guides (which API for which job, live vs standard, MCP vs REST, vs competitors)
+- Decision guides (which API for which job, live vs standard, MCP vs REST, Labs vs live, cost control)
 - Adapter that normalizes DataForSEO responses into vault records
 
 ## Promise

@@ -60,7 +60,6 @@ A competitive gap pack: keyword-gap table (competitor ranks, you do not), page-l
 ## Decisions in play
 - [[dec-labs-vs-live-apis]]: the keyword gap runs entirely on pre-indexed Labs (cheap, slightly stale); confirm only a few high-stakes terms against live SERP.
 - [[dec-which-api-for-which-job]]: Labs for the keyword/page gap, Backlinks for the link gap, Domain Analytics for the tech fingerprint.
-- [[dec-dataforseo-vs-ahrefs-semrush-moz]]: build-your-own gap analysis on raw data versus a packaged competitor tool; DataForSEO wins on cost at scale and white-labeling.
 
 ## Related
 - [[cap-labs-competitor-research]]
@@ -68,9 +67,6 @@ A competitive gap pack: keyword-gap table (competitor ranks, you do not), page-l
 - [[cap-backlinks-api]]
 - [[cap-backlinks-bulk-metrics]]
 - [[cap-domain-analytics]]
-- [[ent-ahrefs]]
-- [[ent-semrush]]
-- [[dec-dataforseo-vs-ahrefs-semrush-moz]]
 - [[dec-which-api-for-which-job]]
 - [[dec-labs-vs-live-apis]]
 - [[play-backlink-audit]]

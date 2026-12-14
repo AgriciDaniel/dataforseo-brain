@@ -72,7 +72,7 @@ Newest first. Dates are the official DataForSEO update publication dates (source
 - **SEOus dashboard coupling (2026-06-26):** new hub [[DataForSEO Brain Home]] + fan-out
   `DataForSEO Brain Map` canvas (Obsidian vault) + the route contract `references/dashboard-map.json`,
   wiring this brain to the self-hosted **SEOus** dashboard (forked from seo-playground, at `~/Desktop/Seous`).
-- 68 content notes across [[concepts/_index|concepts]], [[platforms/_index|platforms]],
+- 63 content notes across [[concepts/_index|concepts]], [[platforms/_index|platforms]],
   [[entities/_index|entities]], [[flows/_index|flows]], and [[decisions/_index|decisions]].
-- Research pack with 104 dated citations: [[research-pack-2026-06-26]].
+- Research pack with 90 dated citations: [[research-pack-2026-06-26]].
 - 42 authentic live response fixtures under `.raw/sources/dataforseo-research/*/fixtures/` (adds Backlinks summary + bulk_ranks and LLM Mentions search, captured 2026-07-08).

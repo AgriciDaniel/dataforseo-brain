@@ -58,7 +58,7 @@ An AI visibility dashboard per engine: mention rate, citation rate, AI share of 
 ## Decisions in play
 - [[dec-which-api-for-which-job]]: LLM Mentions for aggregated brand/citation visibility; LLM Responses for fresh, controllable prompt sampling across models.
 - [[dec-cost-control-strategy]]: LLM Mentions bills per request and per row, so design a fixed prompt/target set and cache; LLM Responses adds a pass-through `money_spent` token charge per model.
-- [[dec-dataforseo-vs-ahrefs-semrush-moz]]: DataForSEO is raw GEO infrastructure, not a finished SOV dashboard; you build the scoring and charts.
+- [[cap-ai-optimization-api]]: DataForSEO is raw GEO infrastructure, not a finished SOV dashboard; you build the scoring and charts.
 
 ## Related
 - [[cap-ai-optimization-api]]

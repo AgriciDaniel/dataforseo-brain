@@ -75,14 +75,11 @@ Folder hubs (created separately, link targets): `index`, `concepts/_index`, `pla
 
 ---
 
-## entities/  (ent-*)  - 8 notes  (raw: `_research/competitive-market.md`, `_research/mcp-integration-ecosystem.md`)
+## entities/  (ent-*)  - 5 notes  (raw: `_research/competitive-market.md`, `_research/mcp-integration-ecosystem.md`)
 | slug | scope |
 |---|---|
 | ent-dataforseo | The vendor: raw-data API positioning (no dashboard), scale, pricing philosophy, trust. |
 | ent-dataforseo-mcp-server | Official MCP server repo: modules, env config, releases, agent integration. |
-| ent-ahrefs | Competitor: AhrefsBot crawler, largest link index, subscription + API units. |
-| ent-semrush | Competitor: all-in-one SaaS, keyword/traffic estimates, API units. |
-| ent-moz | Competitor: DA/PA metrics, Link Explorer, smaller index. |
 | ent-google-ads-keyword-planner | Upstream data source for Keywords Data; GKP bucketing limits DFS smooths. |
 | ent-clickstream-data | Clickstream providers behind DataForSEO Trends / real-volume signals. |
 | ent-llm-model-providers | OpenAI/Anthropic/Google/Perplexity as the models powering AI Optimization. |
@@ -105,13 +102,11 @@ Folder hubs (created separately, link targets): `index`, `concepts/_index`, `pla
 
 ---
 
-## decisions/  (dec-*)  - 7 notes  (the judgment spine; most-linked)
+## decisions/  (dec-*)  - 5 notes  (the judgment spine; most-linked)
 | slug | scope | raw |
 |---|---|---|
 | dec-which-api-for-which-job | Master router: job-to-be-done → module/endpoint (decision table). MOST-LINKED. | all |
 | dec-live-vs-standard-vs-priority | When to pay Live vs queue Standard vs Priority - latency/cost/volume matrix. | appendix/, _research/cost-lifecycle-bestpractices.md |
 | dec-mcp-vs-raw-rest | MCP server (agent-native) vs raw REST (production scale) tradeoffs. | _research/mcp-integration-ecosystem.md |
-| dec-dataforseo-vs-ahrefs-semrush-moz | Data source, pricing model, freshness, build-vs-buy; when DFS wins/loses. | _research/competitive-market.md |
 | dec-cost-control-strategy | The optimization playbook: Live vs Standard, bulk, Labs vs live, sandbox, depth. | _research/cost-lifecycle-bestpractices.md |
 | dec-labs-vs-live-apis | Pre-indexed Labs/Databases (cheap, slightly stale) vs live SERP/Keywords (fresh, costlier). | labs/, databases/, serp/ |
-| dec-when-not-to-use-dataforseo | Anti-patterns: need a UI, tiny volume, non-technical team, per-user latency, niche regions. | _research/competitive-market.md |

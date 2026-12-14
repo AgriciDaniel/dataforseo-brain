@@ -62,10 +62,10 @@
 |---|---|---|
 | Concept notes (`wiki/concepts/`) | 33 | Platform mechanics (lifecycle, cost, auth, limits, errors, sandbox, webhooks) plus one capability note per module |
 | Platform notes (`wiki/platforms/`) | 10 | Each surface from DataForSEO's lens: Google, Bing, YouTube, Amazon, App Stores, review sites, AI assistants |
-| Entity notes (`wiki/entities/`) | 8 | The vendor, the MCP server, competitors (Ahrefs/Semrush/Moz), and upstream data sources |
+| Entity notes (`wiki/entities/`) | 5 | The vendor, the MCP server, and upstream data sources |
 | Workflow notes (`wiki/flows/`) | 10 | Step-by-step pipelines: rank tracking, keyword research, backlink audit, site audit, local SEO, AI visibility, e-commerce |
-| Decision notes (`wiki/decisions/`) | 7 | The judgment spine: which API for which job, live vs standard, MCP vs REST, vs competitors, cost control |
-| Research pack (`wiki/sources/`) | 104 citations | Every claim's dated source: official docs plus competitive and GEO research |
+| Decision notes (`wiki/decisions/`) | 5 | The judgment spine: which API for which job, live vs standard, MCP vs REST, Labs vs live, cost control |
+| Research pack (`wiki/sources/`) | 90 citations | Every claim's dated source: official docs plus competitive and GEO research |
 | Adapter (`dataforseo_brain/`, `scripts/`) | 1 chain | A response importer, cost synthesizer, and markdown report renderer with passing tests |
 
 **Modules covered:** SERP, Keywords Data, DataForSEO Labs, Backlinks, OnPage, Domain Analytics,
@@ -109,7 +109,7 @@ An orchestrated, source-cited pipeline (a watcher thread plus parallel secretari
 ## Quality and verification
 
 - **Brainstein maturity: market-ready (anatomy audit SSS+ 100/100)** - all 8 categories full, zero failing items, `--strict` clean.
-- **76 notes, avg 82 lines, avg 28 wikilinks, 0 dead links, 0 orphans** (independently lint-verified).
+- **71 notes, avg 82 lines, avg 28 wikilinks, 0 dead links, 0 orphans** (independently lint-verified).
 - **Live-verified 2026-06-26** against the production API (43 endpoints exercised; real costs recorded in the cost ledger).
 - **Adapter tests green** (importer, synthesis, renderer, malformed-input) plus a deterministic demo vault.
 - **Honest gaps documented:** the Backlinks API and AI Optimization LLM Mentions require separate dashboard subscriptions (re-verified 2026-06-26, not removed); those modules are covered from official docs.

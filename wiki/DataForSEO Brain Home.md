@@ -59,12 +59,12 @@ Live-verified 2026-06-26; Backlinks and LLM Mentions access re-verified 2026-07-
 - Surfaces: [[plat-amazon-marketplace]] · [[plat-google-shopping]] · [[plat-app-stores]]
 - Playbook: [[play-ecommerce-product-research]]
 
-## 💵 Cost & Platform mechanics - 13 capabilities · 1 playbook · 5 decisions
+## 💵 Cost & Platform mechanics - 13 capabilities · 1 playbook · 3 decisions
 - [[cap-platform-architecture]] · [[cap-task-vs-live-execution]] · [[cap-queue-priority-cost-model]] · [[cap-rate-limits-throughput]]
 - [[cap-status-error-codes]] · [[cap-authentication-security]] · [[cap-sandbox-testing]] · [[cap-webhooks-pingback-postback]]
 - [[cap-locations-languages-targeting]] · [[cap-account-usage-userdata]] · [[cap-data-collection-methodology]] · [[cap-databases]] · [[cap-mcp-server-integration]]
 - Router: [[dec-which-api-for-which-job]]  ·  Cost: [[dec-cost-control-strategy]]  ·  Pipeline: [[play-cost-optimized-pipeline]]
-- More decisions: [[dec-mcp-vs-raw-rest]] · [[dec-when-not-to-use-dataforseo]] · [[dec-dataforseo-vs-ahrefs-semrush-moz]]
+- More decisions: [[dec-mcp-vs-raw-rest]]
 
 ---
 

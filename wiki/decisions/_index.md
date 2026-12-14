@@ -19,7 +19,5 @@ Back to [[index|DataForSEO Brain]].
 - [[dec-which-api-for-which-job]]
 - [[dec-live-vs-standard-vs-priority]]
 - [[dec-mcp-vs-raw-rest]]
-- [[dec-dataforseo-vs-ahrefs-semrush-moz]]
 - [[dec-cost-control-strategy]]
 - [[dec-labs-vs-live-apis]]
-- [[dec-when-not-to-use-dataforseo]]

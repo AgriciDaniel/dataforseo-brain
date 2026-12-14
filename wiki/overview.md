@@ -17,9 +17,8 @@ tags: [dataforseo, overview, orientation]
 ## What DataForSEO is
 DataForSEO is a **raw SEO-data API provider**, not a dashboard. You send REST requests and get back
 structured JSON: SERPs, keyword metrics, backlinks, on-page audits, e-commerce data, business data,
-and AI-answer visibility. It is sold **pay-as-you-go** (a $50 minimum deposit, no seats), which is the
-structural difference from seat-and-subscription tools like [[ent-ahrefs|Ahrefs]] and [[ent-semrush|Semrush]]. See
-[[ent-dataforseo|the vendor entity]] and [[dec-dataforseo-vs-ahrefs-semrush-moz|the competitive decision]].
+and AI-answer visibility. It is sold **pay-as-you-go** (a $50 minimum deposit, no seats). See
+[[ent-dataforseo|the vendor entity]].
 
 ## The platform in one screen
 The API is `https://api.dataforseo.com/v3/{module}/{function}`. Every response carries a `cost`, a
@@ -57,8 +56,7 @@ Throughput limits (2000 calls/min, 30 simultaneous) are in [[cap-rate-limits-thr
 
 ## Who it is for (and who it isn't)
 Best for SaaS builders and in-house engineers who want raw data at scale and will write code.
-Less suitable when you need a UI, have tiny volume, or lack engineering - see
-[[dec-when-not-to-use-dataforseo]]. Agents can reach it through the official
+Less suitable when you need a UI, have tiny volume, or lack engineering. Agents can reach it through the official
 [[cap-mcp-server-integration|MCP server]] or [[dec-mcp-vs-raw-rest|raw REST]].
 
 ## The SEOus dashboard
@@ -75,9 +73,9 @@ with live fixtures captured from the 2026-07-08 re-probe.
 - Start with the router: [[dec-which-api-for-which-job]].
 - Command center: [[DataForSEO Brain Home]] (hub) and the `DataForSEO Brain Map` canvas (Obsidian vault).
 - Mechanics live in [[concepts/_index|Concepts]]; surfaces in [[platforms/_index|Platforms]];
-  competitors and sources in [[entities/_index|Entities]].
+  the vendor, MCP server, and upstream data sources in [[entities/_index|Entities]].
 - End-to-end recipes are in [[flows/_index|Flows]]; the judgment calls in [[decisions/_index|Decisions]].
-- Every claim traces to [[research-pack-2026-06-26|the research pack]] (104 dated citations).
+- Every claim traces to [[research-pack-2026-06-26|the research pack]] (90 dated citations).
 - Operator status: [[meta/dashboard|Dashboard]] · [[hot|Hot]].
 
 ## Sources

@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Removed the vendor comparison material: the DataForSEO vs other vendors decision page, the when-not-to-use page, the competitor entity notes and the competitor positioning table in `references/market-research.md`.
+- Reworded the remaining notes to describe DataForSEO on its own terms (about 1.96T live backlinks, pay-as-you-go pricing) and dropped third-party price comparisons.
+- Updated the index, folder maps, Home hub, platform map canvas, page registry and README counts (5 entity notes, 5 decision notes, 71 notes).
+- Research pack: removed 14 uncited sources about other SEO data vendors; it now holds 90 dated citations.
+- `scripts/live_test_harness.py`: the Labs domain_intersection demo now compares dataforseo.com with searchengineland.com. Fixtures recorded on 2026-06-26 used the previous demo domain and were not regenerated.
+
 ## 1.0.2 - 2026-07-08
 
 - Corrected Backlinks and LLM Mentions access: DataForSEO moved both to pay-as-you-go on 2026-07-01 and removed the $100/mo minimums.

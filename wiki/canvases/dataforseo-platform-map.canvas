@@ -288,16 +288,6 @@
    "width": 320,
    "height": 70,
    "color": "1"
-  },
-  {
-   "id": "d4",
-   "type": "file",
-   "file": "wiki/decisions/dec-dataforseo-vs-ahrefs-semrush-moz.md",
-   "x": 1380,
-   "y": 300,
-   "width": 320,
-   "height": 70,
-   "color": "1"
   }
  ],
  "edges": [
