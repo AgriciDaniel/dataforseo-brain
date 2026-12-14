@@ -65,7 +65,7 @@
 | Entity notes (`wiki/entities/`) | 5 | The vendor, the MCP server, and upstream data sources |
 | Workflow notes (`wiki/flows/`) | 10 | Step-by-step pipelines: rank tracking, keyword research, backlink audit, site audit, local SEO, AI visibility, e-commerce |
 | Decision notes (`wiki/decisions/`) | 5 | The judgment spine: which API for which job, live vs standard, MCP vs REST, Labs vs live, cost control |
-| Research pack (`wiki/sources/`) | 92 citations | Every claim's dated source: official docs plus competitive and GEO research |
+| Research pack (`wiki/sources/`) | 90 citations | Every claim's dated source: official docs plus competitive and GEO research |
 | Adapter (`dataforseo_brain/`, `scripts/`) | 1 chain | A response importer, cost synthesizer, and markdown report renderer with passing tests |
 
 **Modules covered:** SERP, Keywords Data, DataForSEO Labs, Backlinks, OnPage, Domain Analytics,

@@ -61,7 +61,7 @@ Full ledger: `.raw/sources/dataforseo-research/_cost-log.json`; 2026-07-08 Backl
 
 ## Substance-gate status (targets the audit enforces)
 - Wiki notes: 63 content notes + hubs, avg 83 lines, every note >= 8 wikilinks. Gate: avg >= 80 lines, >= 8 links.
-- Research pack: [[research-pack-2026-06-26]] with 92 dated citations. Gate: >= 60.
+- Research pack: [[research-pack-2026-06-26]] with 90 dated citations. Gate: >= 60.
 - Sources ledger: 13 official/vendor sources, refresh_due 2026-07-26. Gate: >= 2 official.
 
 ## Navigation

@@ -10,7 +10,7 @@ tags: [dataforseo, sources, research-pack, citations]
 
 # DataForSEO Brain - Research Pack (2026-06-26)
 
-> 92 dated citations backing every claim in this brain. Official DataForSEO v3 documentation (live-verified 2026-06-26) plus trustworthy external sources (vendor docs, SEO publications, primary research, GitHub). See `.raw/sources/dataforseo-research/` for the full per-endpoint capture and `_cost-log.json` for the live test ledger.
+> 90 dated citations backing every claim in this brain. Official DataForSEO v3 documentation (live-verified 2026-06-26) plus trustworthy external sources (vendor docs, SEO publications, primary research, GitHub). See `.raw/sources/dataforseo-research/` for the full per-endpoint capture and `_cost-log.json` for the live test ledger.
 
 ## Official DataForSEO v3 documentation
 
@@ -97,14 +97,12 @@ tags: [dataforseo, sources, research-pack, citations]
 - [Google Search Central, "Optimizing for Google's AI features"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) - retrieved 2026-06-26
 - [Ahrefs, "Update: 38% of AI Overview Citations...," 2026-03-02](https://ahrefs.com/blog/ai-overview-citations-top-10/) - retrieved 2026-06-26
 - [AirOps, "Tracking LLM Brand Citations," 2026-01-15, updated 2026-06-11](https://www.airops.com/blog/llm-brand-citation-tracking) - retrieved 2026-06-26
-- [Conbersa, "AEO Monitoring Tools Compared," 2026-06](https://www.conbersa.ai/learn/aeo-monitoring-tools-compared) - retrieved 2026-06-26
 - [DataForSEO, "AI Optimization Data API"](https://dataforseo.com/apis/ai-optimization-api) - retrieved 2026-06-26
 - [DataForSEO, "Introducing LLM Mentions API," 2025-11-11](https://dataforseo.com/update/introducing-llm-mentions-api) - retrieved 2026-06-26
 - [arXiv HTML](https://arxiv.org/html/2311.09735) - retrieved 2026-06-26
 - [dataforseo.com](https://dataforseo.com/help-center/define-targets-and-analyze-data-in-llm-mentions-api) - retrieved 2026-06-26
 - [DataForSEO Our Data, live counters](https://dataforseo.com/our-data) - retrieved 2026-06-26
 - [DataForSEO Backlinks API](https://dataforseo.com/apis/backlinks-api) - retrieved 2026-06-26
-- [OnlySearch - where SEO tools get their data](https://onlysearch.ai/blog/competitive-intel-data-sources) - retrieved 2026-06-26
 - [DataForSEO Search Volume methodology](https://dataforseo.com/blog/dataforseo-search-volume-precision-in-our-apis) - retrieved 2026-06-26
 - [Clickstream Data API](https://dataforseo.com/apis/clickstream-data-api) - retrieved 2026-06-26
 - [G2 DataForSEO reviews](https://www.g2.com/products/dataforseo/reviews) - retrieved 2026-06-26

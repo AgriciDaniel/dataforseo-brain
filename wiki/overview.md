@@ -75,7 +75,7 @@ with live fixtures captured from the 2026-07-08 re-probe.
 - Mechanics live in [[concepts/_index|Concepts]]; surfaces in [[platforms/_index|Platforms]];
   the vendor, MCP server, and upstream data sources in [[entities/_index|Entities]].
 - End-to-end recipes are in [[flows/_index|Flows]]; the judgment calls in [[decisions/_index|Decisions]].
-- Every claim traces to [[research-pack-2026-06-26|the research pack]] (92 dated citations).
+- Every claim traces to [[research-pack-2026-06-26|the research pack]] (90 dated citations).
 - Operator status: [[meta/dashboard|Dashboard]] · [[hot|Hot]].
 
 ## Sources

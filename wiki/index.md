@@ -94,7 +94,7 @@ Map: [[decisions/_index|Decisions MOC]]
 - [[dec-labs-vs-live-apis]]
 
 ## Research & visuals
-- [[research-pack-2026-06-26|Research Pack (92 dated citations)]]
+- [[research-pack-2026-06-26|Research Pack (90 dated citations)]]
 - Command-center hub: [[DataForSEO Brain Home]] - capability groups wired to the SEOus dashboard.
 - Fan-out graph: the `DataForSEO Brain Map` canvas (Obsidian vault; hub to 12 modules to SEOus routes).
 - Route ↔ capability ↔ playbook contract: `references/dashboard-map.json` (shared with SEOus).
