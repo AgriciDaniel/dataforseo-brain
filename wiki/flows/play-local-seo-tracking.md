@@ -58,7 +58,6 @@ A per-location local visibility dashboard: pack position by keyword and coordina
 - [[dec-which-api-for-which-job]]: SERP local verticals for pack position, Business Data for the profile and review stream behind each listing.
 - [[dec-live-vs-standard-vs-priority]]: Live for ad-hoc pack checks; Standard task-based for scheduled multi-location tracking and review pulls.
 - [[dec-cost-control-strategy]]: local verticals are one task per request (no 100-task batching), so plan throughput around the location x keyword call count.
-- [[dec-when-not-to-use-dataforseo]]: a non-technical single-location owner who needs a dashboard may be better served by a packaged local-SEO tool than raw data.
 
 ## Related
 - [[cap-serp-api]]

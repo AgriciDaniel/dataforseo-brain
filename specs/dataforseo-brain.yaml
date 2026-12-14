@@ -25,7 +25,7 @@ deliverables:
   - "API capability map and endpoint reference"
   - "Request-lifecycle and cost-control playbooks"
   - "Workflow pipelines (rank tracking, keyword research, backlink audit, site audit, local SEO, AI visibility, e-commerce)"
-  - "Decision guides (which API for which job, live vs standard, MCP vs REST, vs competitors)"
+  - "Decision guides (which API for which job, live vs standard, MCP vs REST, Labs vs live, cost control)"
   - "Adapter that normalizes DataForSEO responses into vault records"
 refusal_rules:
   - "No endpoint, parameter, cost, or auth claim without a current official docs citation"

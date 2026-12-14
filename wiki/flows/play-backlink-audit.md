@@ -59,7 +59,7 @@ A backlink audit pack: profile summary metrics, ranked referring-domain table, a
 ## Decisions in play
 - [[dec-which-api-for-which-job]]: Backlinks API summary/referring_domains/anchors for the profile, bulk endpoints for spam scoring at scale.
 - [[dec-cost-control-strategy]]: prefer the bulk endpoints (up to 1,000 targets per billed request) over per-target calls.
-- [[dec-dataforseo-vs-ahrefs-semrush-moz]]: DataForSEO's index is its own crawler, so counts differ from Ahrefs/Moz; keep one source of truth per report.
+- [[cap-backlinks-api]]: DataForSEO's index comes from its own crawler, so counts differ from other tools; keep one source of truth per report.
 
 ## Related
 - [[cap-backlinks-api]]
@@ -67,9 +67,6 @@ A backlink audit pack: profile summary metrics, ranked referring-domain table, a
 - [[cap-task-vs-live-execution]]
 - [[cap-data-collection-methodology]]
 - [[cap-account-usage-userdata]]
-- [[ent-ahrefs]]
-- [[ent-moz]]
-- [[dec-dataforseo-vs-ahrefs-semrush-moz]]
 - [[dec-which-api-for-which-job]]
 - [[play-competitor-gap-analysis]]
 - [[index]]

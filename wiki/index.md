@@ -64,13 +64,10 @@ Map: [[platforms/_index|Platforms MOC]]
 - [[plat-review-platforms]]
 - [[plat-ai-assistants]]
 
-## Entities (vendor, MCP, competitors)
+## Entities (vendor, MCP, data sources)
 Map: [[entities/_index|Entities MOC]]
 - [[ent-dataforseo]]
 - [[ent-dataforseo-mcp-server]]
-- [[ent-ahrefs]]
-- [[ent-semrush]]
-- [[ent-moz]]
 - [[ent-google-ads-keyword-planner]]
 - [[ent-clickstream-data]]
 - [[ent-llm-model-providers]]
@@ -93,10 +90,8 @@ Map: [[decisions/_index|Decisions MOC]]
 - [[dec-which-api-for-which-job]]
 - [[dec-live-vs-standard-vs-priority]]
 - [[dec-mcp-vs-raw-rest]]
-- [[dec-dataforseo-vs-ahrefs-semrush-moz]]
 - [[dec-cost-control-strategy]]
 - [[dec-labs-vs-live-apis]]
-- [[dec-when-not-to-use-dataforseo]]
 
 ## Research & visuals
 - [[research-pack-2026-06-26|Research Pack (104 dated citations)]]
