@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: ai-optimization
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, ai-optimization, llm, geo]
 related:
   - "[[cap-ai-optimization-api]]"
@@ -54,7 +54,7 @@ LLM model providers are the external AI vendors whose models DataForSEO calls an
 ## What it covers (endpoints)
 - LLM Responses: programmatic prompts to each provider, returning structured answer text and metadata.
 - LLM Mentions: `search`, top domains, top pages, aggregated, and cross-model endpoints for citation visibility.
-- AI Keyword Data: search volume for AI-era/conversational queries (observed cost ~$0.0101 per call in the brain's runs).
+- AI Keyword Data: search volume for AI-era/conversational queries ($0.01 per task + $0.0001 per keyword).
 - LLM Scraper: structured extraction from AI answer pages.
 
 ## Where it fits in this brain

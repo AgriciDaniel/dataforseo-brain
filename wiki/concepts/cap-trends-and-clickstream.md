@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: keywords
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, keywords, clickstream]
 related:
   - "[[cap-keywords-data-api]]"
@@ -46,7 +46,7 @@ Google Trends returns `items[]` of typed elements; the graph carries `data[]` wi
 - Clickstream Data is derived from anonymized clickstream panels, with Bing search volume used as a normalization baseline for supported locations; misspelled keywords auto-correct via Google Ads API validation.
 
 ## Cost & method notes
-- All charged per request regardless of keyword count. In the cost log: Google Trends Explore $0.009, DataForSEO Trends Explore $0.001, and Clickstream DataForSEO Search Volume $0.15 (the priciest single keyword call in the sample).
+- All charged per request regardless of keyword count. List prices: Google Trends Explore $0.0027 Standard, $0.011 Live; DataForSEO Trends Explore $0.0012; Clickstream DataForSEO Search Volume and Global Search Volume $0.18 per task; Bulk Clickstream Search Volume $0.012 + $0.00012 per keyword (pricing page, 2026-12-15).
 - Clickstream global_search_volume cost varies by volume rather than being flat, since it returns a full per-country distribution.
 - DataForSEO Trends and Clickstream are Live-only. Google Trends supports Live and Standard. See [[cap-task-vs-live-execution]] and [[cap-queue-priority-cost-model]].
 
@@ -55,7 +55,7 @@ Use these to add timing and real-volume context to [[play-keyword-research-workf
 
 ## Gotchas / limits
 - Google Trends throttles at 250 Live tasks/min and 500K total daily requests across all Trends endpoints; DataForSEO recommends spreading requests over days.
-- DataForSEO Trends and Clickstream allow 2000 calls/min and 30 simultaneous requests.
+- DataForSEO Trends and Clickstream allow 10000 calls/min and 30 simultaneous requests.
 - Google Trends values are relative (0-100), not absolute volume; for absolute real-volume use Clickstream.
 - Historical web data starts 2004-01-01; news/ecommerce start 2008-01-01.
 - Google Trends rejects special characters in keywords and limits topics/queries item types to a single keyword per request.

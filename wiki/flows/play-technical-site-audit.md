@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: onpage
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, onpage, audit]
 related:
   - "[[cap-onpage-api]]"
@@ -41,7 +41,7 @@ A site needs a technical health check: a migration QA, a pre-launch gate, a quar
 7. Compile a prioritized fix list (blocker -> high -> medium) mapped to specific URLs, and re-crawl after fixes to confirm.
 
 ## Cost & cadence
-- Billing is per crawled page set at `task_post`; unused page allocations are refunded. The cost-log shows a small task cost of $0.00125 for a 10-page crawl, and `on_page/instant_pages` at $0.000125 for a single page.
+- Billing is per crawled page set at `task_post`; unused page allocations are refunded. Each basic page costs $0.00015, so a 10-page crawl is $0.0015; `on_page/instant_pages` is also $0.00015 (pricing page, 2026-12-15).
 - Extra charges apply for `load_resources`, `enable_javascript`, `enable_browser_rendering`, `custom_js`, and `calculate_keyword_density`; enable them only when you need rendered/CWV data.
 - Retrieving `summary`/pages/links results via GET costs $0 (cost field 0) since you already paid at POST.
 - Cadence: full crawl monthly or quarterly; `instant_pages` for ad-hoc single-page checks; Lighthouse on a small template sample, not every page.
@@ -52,7 +52,7 @@ A technical audit report: site `onpage_score`, an issue inventory with page coun
 ## Pitfalls / limits
 - Setting `max_crawl_pages: 1` disables sitewide checks unless `force_sitewide_checks: true`.
 - `crawl_delay` defaults to 2000ms; lowering it on a fragile server can cause crawl errors (`extended_crawl_status` will flag `site_unreachable` or `too_many_redirects`).
-- Max 100 tasks per POST; Instant Pages, Content Parsing Live, and Page Screenshot are capped at 20. 2,000 calls/min, 30 simultaneous, 120s timeout.
+- Max 100 tasks per POST; Instant Pages, Content Parsing Live, and Page Screenshot are capped at 20. 10,000 calls/min, 30 simultaneous, 120s timeout.
 - `onpage_score` depends on how many pages were crawled; compare like-for-like crawl sizes across runs.
 - HTML/raw results have shorter retention (7 days) than standard results (30 days); pull what you need promptly.
 

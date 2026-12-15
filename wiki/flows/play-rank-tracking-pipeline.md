@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: serp
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, serp, rank-tracking]
 related:
   - "[[cap-serp-api]]"
@@ -41,8 +41,8 @@ A defined tracking set is created or refreshed: each row is a `keyword` plus a `
 8. Poll `user_data` sparingly (limit 6/min) to watch `money.balance` and avoid the daily cost cap (error 40203).
 
 ## Cost & cadence
-- SERP Google Organic pricing (base 10 results): Standard Normal $0.0006/SERP, Standard High $0.0012/SERP, Live $0.002/SERP. The project cost-log shows `serp/google/organic/live/advanced` billing exactly $0.002.
-- Raising `depth` above the default 10 increases cost (roughly doubles per extra 100 results); keep `depth` at 10 unless you genuinely track deep positions.
+- SERP Google Organic pricing (base 10 results): Standard Normal $0.0006/SERP, Standard High $0.0012/SERP, Live $0.002/SERP.
+- Raising `depth` above the default 10 increases cost (one base price per extra 10 results); keep `depth` at 10 unless you genuinely track deep positions.
 - 1,000 keywords daily at Standard Normal is about $0.60/day ($18/month); at Live it is about $2/day. The Standard delta is the single biggest lever, so reserve Live for ad-hoc spot checks.
 - Cadence: daily for priority terms, weekly for the long tail. Standard Normal turnaround is roughly 5 minutes, High about 1 minute, Live about 2-6 seconds.
 
@@ -52,7 +52,7 @@ A position time-series table (keyword, location, device, date, rank_absolute, ra
 ## Pitfalls / limits
 - Keyword special operators (`site:`, `filetype:`, `allinanchor:`, etc.) trigger a 5x keyword-cost multiplier; strip them from tracked terms unless intended.
 - Standard results expire after 30 days; requesting them later returns error 40403. Live results are never stored, so a dropped Live response is lost.
-- Rate ceiling is 2,000 calls/min and max 100 tasks per `task_post`; Live SERP also has a 120s timeout.
+- Rate ceiling is 10,000 calls/min and max 100 tasks per `task_post`; Live SERP also has a 120s timeout.
 - Do not engineer concurrency to beat the queue. DataForSEO explicitly advises Standard + High priority over Live for bulk; webhooks unlock 100,000+ tasks/day.
 - `device: mobile` and `desktop` are different SERPs; track them as separate rows, not one.
 

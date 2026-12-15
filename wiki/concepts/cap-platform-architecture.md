@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: platform
 status: stable
 created: 2026-06-26
-updated: 2026-07-08
+updated: 2026-12-15
 tags: [dataforseo, platform, architecture]
 related:
  - "[[cap-task-vs-live-execution]]"
@@ -38,14 +38,14 @@ DataForSEO is an API-first, raw-data provider with no dashboard: every product i
 Top-level envelope fields (verbatim from `appendix/user_data`): `version`, `status_code`, `status_message`, `time` (total execution seconds), `cost` (total tasks cost in USD), `tasks_count`, `tasks_error`, and `tasks` (array). Each `tasks[]` entry carries its own `id` (UUID), `status_code`, `status_message`, and a `result` array holding the actual payload. So errors and cost are reported at both the response level and the per-task level. Success is `20000` ("Ok.") on a response and `20100` ("Task Created.") when a Standard task is accepted into the queue. See [[cap-status-error-codes]].
 
 ## Cost & method notes
-The `cost` field on the envelope is the authoritative per-call charge; per-task `cost` lets you attribute spend. Standard Normal (priority 1) is cheapest, Standard High (priority 2) ~2x, Live ~3.3x of Standard Normal for the same SERP. Billing is per task you set, not per result page collected; you can re-collect Standard results free for 30 days. Cost mechanics live in [[cap-queue-priority-cost-model]]; live-observed per-call costs (2026-06-26) range from $0.000125 (OnPage instant_pages) to $0.15 (clickstream search volume).
+The `cost` field on the envelope is the authoritative per-call charge; per-task `cost` lets you attribute spend. Standard Normal (priority 1) is cheapest, Standard High (priority 2) ~2x, Live ~3.3x of Standard Normal for the same SERP. Billing is per task you set, not per result page collected; you can re-collect Standard results free for 30 days. Cost mechanics live in [[cap-queue-priority-cost-model]]; list prices range from $0.00015 (OnPage instant_pages) to $0.18 (Clickstream DataForSEO Search Volume) per call (pricing page, 2026-12-15).
 
 ## When to use / how it fits
 Read this first when integrating any module. It underpins every workflow ([[play-rank-tracking-pipeline]], [[play-cost-optimized-pipeline]]) and the master routing decision [[dec-which-api-for-which-job]]. The MCP server ([[cap-mcp-server-integration]]) wraps this same shape for agents.
 
 ## Gotchas / limits
 - You cannot pass login/password as URL params, and you do not call a separate auth endpoint.
-- 2000 calls/min, 30 simultaneous, ≤100 tasks/POST apply platform-wide. See [[cap-rate-limits-throughput]].
+- 10000 calls/min, 30 simultaneous, ≤100 tasks/POST apply platform-wide. See [[cap-rate-limits-throughput]].
 - Live results are not stored; Standard results expire after 30 days (status 40403). See [[cap-account-usage-userdata]].
 - `databases` is a separate pre-indexed product delivered as datasets, not the 30-day task window. See [[cap-databases]].
 

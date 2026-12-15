@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: labs
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, decision, labs, databases, cost]
 related:
   - "[[cap-labs-keyword-research]]"
@@ -24,7 +24,7 @@ DataForSEO can answer many questions two ways: from a pre-computed database (Dat
 | Dimension | Labs / Databases | Live SERP / Keywords |
 |---|---|---|
 | Freshness | Pre-indexed; updated on cycles, not last-minute | Real-time scrape / live call |
-| Cost | ~$0.01/task + $0.0001/item (Labs) | SERP $0.002 live; Google Ads SV ~$0.075 |
+| Cost | $0.012/task + $0.00012/item (Labs) | SERP $0.002 live; Google Ads SV $0.09 live, $0.06 Standard |
 | Method | Labs is Live-POST-only against a DB | SERP/Keywords support Live + Standard |
 | Best for | ideas, difficulty, intent, competitors, historical, bulk | current rankings, fresh volume, AI Overviews |
 
@@ -48,7 +48,7 @@ Practitioner write-ups report routing historical/analytical queries to Labs inst
 
 ## Gotchas / limits
 - Labs data is as fresh as its last index cycle; for volatile SERPs/news, prefer live.
-- `include_clickstream_data: true` on Labs doubles request cost (observed: `categories_for_domain` jumped from a baseline to $0.02 with richer data).
+- `include_clickstream_data: true` on Labs doubles request cost (per the Labs pricing page, 2026-12-15).
 - Databases are bulk artifacts with multi-week refresh cycles - wrong tool for daily monitoring.
 - The 60-70% savings figure is a practitioner estimate; validate against your own invoice.
 

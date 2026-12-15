@@ -49,7 +49,7 @@ Net: Live costs ~3.3x Standard-Normal; High priority is ~2x Normal.
 - Accidental Live usage is the classic footgun: ~3.3x the Standard-Normal rate for data you did not need in real time.
 - Live results are not stored (capture from the response); Standard results are retained 30 days, re-collectable at no extra charge ([[cap-task-vs-live-execution]]).
 - Live SERP has a 120-second timeout (set your client timeout to 120s) and a 30-simultaneous-request ceiling on database/Live APIs ([[cap-rate-limits-throughput]]).
-- Raising `depth` above the default ~doubles price per extra 100 results, independent of mode.
+- On SERP endpoints, raising `depth` adds one base price per extra 10 results, independent of mode.
 
 ## Worked sizing
 - 10,000 SERPs, not time-critical: Standard Normal ~$6 vs Live ~$20 - prefer Standard.

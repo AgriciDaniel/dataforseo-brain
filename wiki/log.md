@@ -4,13 +4,20 @@ title: "DataForSEO Brain - Build & Change Log"
 domain: dataforseo
 status: stable
 created: 2026-06-26
-updated: 2026-07-08
+updated: 2026-12-15
 tags: [dataforseo, log, changelog]
 ---
 
 # DataForSEO Brain - Build & Change Log
 
 > Append-only; newest on top. Hub: [[index|Master Index]].
+
+## 2026-12-15 - Prices and rate limit corrected
+Checked against DataForSEO's pricing pages and error reference on 2026-12-15.
+
+- **Prices:** notes now state list prices after the 2026-07-01 update, for example Backlinks $0.024 per request + $0.000036 per row, Labs $0.012 per task + $0.00012 per item, and Google Ads $0.06 Standard or $0.09 Live per task. See [[cap-queue-priority-cost-model]].
+- **Rate limit:** 10,000 API calls a minute for the account. Endpoint limits such as Google Ads Live at 12 a minute are unchanged. See [[cap-rate-limits-throughput]].
+- **History kept:** the 2026-06-26 cost log still shows what the test calls cost then.
 
 ## 2026-12-14 - Vendor comparison content removed
 Removed the pages that compared DataForSEO with other SEO data vendors or pointed readers to them.

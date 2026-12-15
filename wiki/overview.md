@@ -4,7 +4,7 @@ title: "DataForSEO Brain - Overview"
 domain: dataforseo
 status: stable
 created: 2026-06-26
-updated: 2026-07-08
+updated: 2026-12-15
 tags: [dataforseo, overview, orientation]
 ---
 
@@ -52,7 +52,7 @@ Billing is per-result or per-request, with priority levels and a `cost` field on
 The levers (Standard vs Live, bulk endpoints, Labs vs live, the free [[cap-sandbox-testing|sandbox]],
 [[cap-webhooks-pingback-postback|webhooks]] over polling, depth tuning) are collected in
 [[dec-cost-control-strategy]] and the [[play-cost-optimized-pipeline|cost-optimized pipeline]].
-Throughput limits (2000 calls/min, 30 simultaneous) are in [[cap-rate-limits-throughput]].
+Throughput limits (10000 calls/min, 30 simultaneous) are in [[cap-rate-limits-throughput]].
 
 ## Who it is for (and who it isn't)
 Best for SaaS builders and in-house engineers who want raw data at scale and will write code.

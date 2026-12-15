@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: backlinks
 status: stable
 created: 2026-06-26
-updated: 2026-07-08
+updated: 2026-12-15
 tags: [dataforseo, backlinks, link-intelligence]
 related:
   - "[[cap-backlinks-bulk-metrics]]"
@@ -56,7 +56,7 @@ Summary-style responses carry `rank`, `backlinks`, `referring_domains`, `referri
 ## Cost & method notes
 - Endpoints are Live/synchronous; per-request billing. Since 2026-07-01, Backlinks live endpoints are pay-as-you-go and no separate add-on subscription is required.
 - **Access mechanics:** gated through 2026-06-26; removed 2026-07-01 when DataForSEO moved all APIs to pay-as-you-go. Existing Backlinks subscriptions were auto-cancelled and accounts keep access without a monthly minimum. The old Make.com, n8n, and Google Sheets connector waiver is historical and now moot because there is no minimum left to waive; see [[cap-llm-mentions-visibility]] for the parallel LLM Mentions change.
-- **Per-call pricing (flat across the pay-as-you-go endpoints):** $0.02 per request + $0.00003 per returned row, max 1,000 rows per request - roughly **$0.05 per 1,000 backlinks** (1 request + 1,000 rows = $0.05).
+- **Per-call pricing (flat across the pay-as-you-go endpoints):** $0.024 per request + $0.000036 per returned row, max 1,000 rows per request, so about **$0.06 per 1,000 backlinks** (1 request + 1,000 rows = $0.06) (pricing page, 2026-12-15).
 - In the 2026-06-26 live cost log, `summary`, `referring_domains`, and `anchors` returned task status `40204` with `cost: 0.0`. Re-probed live on 2026-07-08, `/v3/backlinks/summary/live` and `/v3/backlinks/bulk_ranks/live` returned `20000 Ok` with real data; fixtures: `.raw/sources/dataforseo-research/backlinks/fixtures/summary-live.json` and `.raw/sources/dataforseo-research/backlinks/fixtures/bulk_ranks-live.json`.
 - The data comes from DataForSEO's own backlink crawler and index, sourced and refreshed independently. See [[cap-data-collection-methodology]] and [[cap-queue-priority-cost-model]].
 
@@ -66,7 +66,7 @@ This module drives [[play-backlink-audit]] (summary -> referring domains -> new/
 ## Gotchas / limits
 - **Access status timeline:** gated through 2026-06-26; removed 2026-07-01 when DataForSEO moved all APIs to pay-as-you-go. The earlier 2026-06-26 note that the subscription was NOT removed was accurate then, but became false after the published pricing update. Treat `40204` for Backlinks as historical and legacy; a pay-as-you-go account no longer receives it for Backlinks live endpoints verified 2026-07-08. See [[cap-status-error-codes]].
 - No $100/month Backlinks add-on remains; budget for per-request and per-row usage before building on this module.
-- 2000 API calls/min, max 30 simultaneous requests; `offset` past 20000 should switch to a search-after token.
+- 10000 API calls/min (raised from 2000 on 2026-10-19 per the DataForSEO updates feed), max 30 simultaneous requests; `offset` past 20000 should switch to a search-after token.
 - Spam score and rank are model estimates, not Google signals; treat them as relative, not authoritative.
 - Historical depth starts January 2019; older link history is not available. The `new_backlinks` / `lost_backlinks` and new/lost referring-domain fields are a narrower window: they only populate from May 2021 onward, so velocity metrics before that date are blank.
 

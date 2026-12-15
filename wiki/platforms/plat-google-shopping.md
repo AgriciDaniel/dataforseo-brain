@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: merchant
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, platform, merchant, google-shopping, ecommerce]
 related:
   - "[[cap-merchant-api]]"
@@ -43,7 +43,7 @@ The Merchant API's Google group turns Google Shopping into structured commerce d
 ## Cost & method notes
 - All five Google Merchant endpoints use the Standard method: charge only for posting the task, results free for 30 days. See [[cap-task-vs-live-execution]].
 - Priority 1 (normal) versus 2 (high); high costs more. See [[cap-queue-priority-cost-model]].
-- 2000 calls/min; 100 tasks/POST. See [[cap-rate-limits-throughput]].
+- 10000 calls/min; 100 tasks/POST. See [[cap-rate-limits-throughput]].
 
 ## When to use / how it fits
 - Pricing and product intelligence inside an e-commerce research loop: [[play-ecommerce-product-research]].

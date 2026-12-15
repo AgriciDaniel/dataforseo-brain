@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: merchant
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, platform, merchant, amazon, ecommerce]
 related:
   - "[[cap-merchant-api]]"
@@ -41,8 +41,8 @@ DataForSEO reaches Amazon two ways. The Merchant API scrapes live Amazon: keywor
 
 ## Cost & method notes
 - Merchant tasks charge only for posting; results are retrievable free for 30 days; Standard and Live both exist; priority 2 costs more. See [[cap-task-vs-live-execution]].
-- Labs Amazon endpoints are Live-only POST against the pre-indexed database, so they cost less than a live scrape (example tasks around $0.011). See [[dec-labs-vs-live-apis]].
-- 2000 calls/min; Merchant allows 100 tasks/POST; Labs allows 30 simultaneous requests. See [[cap-rate-limits-throughput]].
+- Labs Amazon endpoints are Live-only POST against the pre-indexed database, so they cost less than a live scrape ($0.012 per task + $0.00012 per item). See [[dec-labs-vs-live-apis]].
+- 10000 calls/min; Merchant allows 100 tasks/POST; Labs allows 30 simultaneous requests. See [[cap-rate-limits-throughput]].
 
 ## When to use / how it fits
 - Full product and ASO intelligence loop blending Merchant, Labs, and App Data: [[play-ecommerce-product-research]].

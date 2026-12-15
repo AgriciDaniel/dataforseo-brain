@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: content-analysis
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, content-analysis, sentiment]
 related:
   - "[[cap-labs-market-analysis]]"
@@ -45,9 +45,9 @@ This module is brand-mention and sentiment intelligence over a pre-built citatio
 Search returns `total_count`, `items_count`, `offset_token`, and per-citation `type`, `url`, `domain`, `main_domain`, `url_rank`, `domain_rank`, `content_info.title`, `content_info.snippet`, `content_info.sentiment_connotations`, `content_info.connotation_types`, `content_info.rating`, `page_category`, and `fetch_time`. The sentiment object holds `anger`, `happiness`, `love`, `sadness`, `share`, and `fun`; the connotation object holds `positive`, `negative`, and `neutral`. Aggregate endpoints add `top_domains`, `text_categories`, `page_categories`, `page_types`, `countries`, and `languages`; rating distribution adds bucketed `rating_distribution`; trends add a `date` series.
 
 ## Cost & method notes
-- All analysis endpoints are Live; per-request billing. The cost log shows `/v3/content_analysis/search/live` at $0.02015 and `/v3/content_analysis/summary/live` at $0.02003.
+- All analysis endpoints are Live. Search, Phrase Trends and Category Trends cost $0.024 per task + $0.000036 per row; Summary, Sentiment Analysis and Rating Distribution cost a flat $0.024 per task (pricing page, 2026-12-15).
 - The `categories`, `filters`, and `id_list` helpers are free.
-- Because the corpus is pre-indexed, costs are flat per request rather than per result; see [[cap-queue-priority-cost-model]].
+- The corpus is pre-indexed, so calls cost far less than a live crawl; see [[cap-queue-priority-cost-model]].
 
 ## When to use / how it fits
 Use Content Analysis to gauge how a brand, product, or topic is talked about and where the content gaps are. It feeds the sentiment step of [[play-content-strategy-brief]] and complements review intelligence in [[cap-business-data-api]] and [[plat-review-platforms]]. Its category taxonomy mirrors [[cap-labs-market-analysis]], so the two pair well for demand-plus-sentiment mapping. Route jobs via [[dec-which-api-for-which-job]].
@@ -55,7 +55,7 @@ Use Content Analysis to gauge how a brand, product, or topic is talked about and
 ## Gotchas / limits
 - Trend history starts 2022-10-31; there is nothing earlier.
 - All endpoints are synchronous only, with no POST-then-GET queue; `id_list` is rate-limited to 10 calls/min and returns task IDs up to 6 months back, but metadata is only available for tasks from the past month, and `include_metadata: true` caps the lookback to 1 month.
-- 2000 API calls/min, max 8 filters, max 3 sort rules; use `offset_token` past 10000 results.
+- 10000 API calls/min (raised from 2000 on 2026-10-19 per the DataForSEO updates feed), max 8 filters, max 3 sort rules; use `offset_token` past 10000 results.
 - Sentiment is model-derived from text, not verified human labels; treat thresholds as tunable heuristics.
 - `search_mode: one_per_domain` collapses many citations from the same site into a single row, which changes both `total_count` and the apparent sentiment mix versus `as_is`.
 - The `keyword_fields` and `page_type` filters scope where the term is matched (title vs snippet, news vs ecommerce vs forum), so the same keyword can yield very different citation sets depending on how you constrain it.

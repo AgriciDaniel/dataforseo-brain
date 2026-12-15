@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: business-data
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, platform, business-data, reviews, reputation]
 related:
   - "[[cap-business-data-api]]"
@@ -43,7 +43,7 @@ Reputation data spans two modules. The Business Data API reads structured review
 ## Cost & method notes
 - Trustpilot, Tripadvisor, and Google review/search endpoints are Standard: charge only for setting the task, results free for 30 days. See [[cap-task-vs-live-execution]].
 - Pinterest and the Content Analysis endpoints are Live-only and charge per request (Pinterest per URL). See [[cap-queue-priority-cost-model]].
-- 2000 calls/min; Business Data 100 tasks/POST; Content Analysis 30 simultaneous requests. See [[cap-rate-limits-throughput]].
+- 10000 calls/min; Business Data 100 tasks/POST; Content Analysis 30 simultaneous requests. See [[cap-rate-limits-throughput]].
 
 ## When to use / how it fits
 - Per-location reputation tracking next to local rank tracking: [[play-local-seo-tracking]].

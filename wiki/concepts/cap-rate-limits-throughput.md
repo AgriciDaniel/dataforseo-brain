@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: platform
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, platform, rate-limits]
 related:
  - "[[cap-platform-architecture]]"
@@ -15,13 +15,13 @@ related:
 
 # Rate Limits & Throughput
 
-> The hard ceilings every integration must respect: 2000 calls/min, 30 simultaneous queries, ≤100 tasks per POST, and a 120s Live timeout, plus how batching multiplies throughput. Sits under [[index|DataForSEO Brain]] → [[concepts/_index|Concepts]].
+> The hard ceilings every integration must respect: 10000 calls/min, 30 simultaneous queries, ≤100 tasks per POST, and a 120s Live timeout, plus how batching multiplies throughput. Sits under [[index|DataForSEO Brain]] → [[concepts/_index|Concepts]].
 
 ## Overview
 DataForSEO enforces account-wide throughput limits that govern all v3 endpoints. Hitting a limit returns a specific status_code rather than silently dropping the request, so a correct client reads the code and backs off. The same limits apply in the sandbox. Architecting around them - batch tasks, prefer the Standard queue, collect via webhooks - is the main scaling pattern.
 
 ## What it covers
-- 2000 API calls per minute total (POST + GET combined); exceeding → status 40202.
+- 10000 API calls per minute total (POST + GET combined; raised from 2000 on 2026-10-19 per the DataForSEO updates feed); exceeding → status 40202.
 - Up to 100 tasks per POST request; exceeding → 40006. Live methods: 1 task per POST.
 - Maximum 30 simultaneous queries (for database-backed/Live APIs: Labs, Backlinks, Content Analysis, Trends, Domain Analytics, OnPage, Clickstream, AI Optimization); exceeding → 40209.
 - Daily cost limit (configurable) → 40203 when exceeded.
@@ -36,7 +36,7 @@ DataForSEO enforces account-wide throughput limits that govern all v3 endpoints.
 
 ## Response / what you get back
 - Live response headers `X-RateLimit-Limit` and `X-RateLimit-Remaining` let clients self-throttle.
-- Throughput math: 1 task/call caps you at 2,000 tasks/min; 100 tasks/call yields 200,000 tasks/min - batching is the primary scaling multiplier.
+- Throughput math: 1 task/call caps you at 10,000 tasks/min; 100 tasks/call yields 1,000,000 tasks/min (limit raised from 2,000 on 2026-10-19) - batching is the primary scaling multiplier.
 - Official volume guidance: pingbacks/postbacks "enable you to work with more than 1000 tasks per minute or 100,000 tasks a day."
 
 ## Cost & method notes
@@ -50,15 +50,15 @@ Plan capacity here before building [[play-rank-tracking-pipeline]] or [[play-cos
 - Cap Live/database worker pools at ~30 threads; on widespread failures pause 5-10 minutes before resuming.
 - DataForSEO explicitly advises preferring Standard POST/GET over engineering concurrency to beat the 30-simultaneous cap.
 - Need more throughput → contact DataForSEO support for a custom limit increase.
-- Sandbox shares the identical limits (2000/min, 100 tasks/POST). See [[cap-sandbox-testing]].
+- Sandbox shares the identical limits (10000/min, 100 tasks/POST). See [[cap-sandbox-testing]].
 
 - The 30-simultaneous cap applies to database-backed/Live APIs: Labs, Backlinks, Content Analysis, Trends, Domain Analytics, OnPage, Clickstream, AI Optimization.
 - Instant Pages, Content Parsing Live, and Page Screenshot allow a maximum of 20 tasks per POST. See [[cap-onpage-api]].
 - Live Google Ads (Keywords Data) is limited to 12 calls/min; Live Google Trends to 250/min system-wide. See [[cap-keywords-data-api]].
 - `tasks_ready` is limited to 20/min (per the live help-center; an earlier 60/min figure was unverified); `appendix/user_data` to 6/min; status/errors to 10/min. See [[cap-account-usage-userdata]].
 - Live responses expose `X-RateLimit-Limit`/`X-RateLimit-Remaining` headers for client self-throttling.
-- Batching is the main multiplier: 1 task/call caps at 2,000 tasks/min, 100 tasks/call reaches 200,000 tasks/min.
-- Errored tasks (e.g. 40006, 40209) are not billed but still count as calls against the 2000/min ceiling. See [[cap-status-error-codes]].
+- Batching is the main multiplier: 1 task/call caps at 10,000 tasks/min, 100 tasks/call reaches 1,000,000 tasks/min.
+- Errored tasks (e.g. 40006, 40209) are not billed but still count as calls against the 10000/min ceiling. See [[cap-status-error-codes]].
 - Labs being Live-only means heavy Labs use must respect the concurrency cap. See [[cap-labs-keyword-research]].
 - Prefer Standard queue over engineering concurrency to beat the simultaneous cap. See [[cap-task-vs-live-execution]].
 - Validate throughput handling for free in the sandbox, which shares the same limits. See [[cap-sandbox-testing]].

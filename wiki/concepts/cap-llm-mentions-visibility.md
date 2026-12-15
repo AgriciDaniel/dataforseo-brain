@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: ai-optimization
 status: stable
 created: 2026-06-26
-updated: 2026-07-08
+updated: 2026-12-15
 tags: [dataforseo, ai-optimization, geo]
 related:
   - "[[cap-ai-optimization-api]]"
@@ -55,7 +55,7 @@ LLM Mentions is the data engine of [[play-ai-visibility-tracking]] and the GEO l
 ## Gotchas / limits
 - Access is now plain pay-as-you-go, with no subscription or activation step. It returned `40204` through 2026-06-26; that gate was removed 2026-07-01 when DataForSEO moved all APIs to pay-as-you-go. A live re-probe on 2026-07-08 returned `20000 Ok` with real data for `/v3/ai_optimization/llm_mentions/search/live`; fixture: `.raw/sources/dataforseo-research/ai-optimization/fixtures/llm-mentions-search.json`. See [[cap-status-error-codes]].
 - ChatGPT coverage uses model GPT-5 and covers United States (location_code 2840) and English only; Google AI Overview (`model_name` always `google_ai_overview`) supports multiple locations and languages and is the broad-coverage platform. The launch announcement notes initial coverage is narrower than the marketing list.
-- Execution up to 120 seconds; 2000 calls/min; one task per call; `offset` max 9,000 (use `search_after_token` beyond 20,000 results).
+- Execution up to 120 seconds; 10000 calls/min; one task per call; `offset` max 9,000 (use `search_after_token` beyond 20,000 results).
 - Citation churn is high (industry studies report 40-60% of cited sources change month to month), so trends matter more than any single snapshot. See [[cap-data-collection-methodology]].
 - For the `google` platform the `model_name` is always `google_ai_overview`; there is no per-Gemini-version selection here, unlike LLM Responses.
 - `impressions` is deprecated and returns null across all aggregation endpoints, so do not build metrics on it.

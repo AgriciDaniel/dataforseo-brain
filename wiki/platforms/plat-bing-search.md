@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: serp
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, platform, serp, bing, microsoft]
 related:
   - "[[cap-serp-non-google-engines]]"
@@ -55,7 +55,7 @@ Bing matters for two reasons. First, it is a full second SERP surface that DataF
 - Bing publishes updated performance data only after the 3rd of each month.
 - Keyword Suggestions For URL returns a `confidence_score` (0.0-1.0), the probability a keyword matches a user's query, sorted high to low, which is a different signal from raw volume.
 - Audience Estimation returns ranges (`est_impressions`, `est_audience_size`, `est_clicks`, `est_spend`) plus a `suggested_bid` and `suggested_budget`, not point estimates.
-- Up to 2000 API calls/min. See [[cap-rate-limits-throughput]].
+- Up to 10000 API calls/min (raised from 2000 on 2026-10-19 per the DataForSEO updates feed). See [[cap-rate-limits-throughput]].
 
 ## Related
 - [[cap-serp-non-google-engines]]

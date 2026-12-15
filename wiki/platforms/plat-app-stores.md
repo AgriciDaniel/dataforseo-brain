@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: app-data
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, platform, app-data, aso, mobile]
 related:
   - "[[cap-app-data-api]]"
@@ -40,8 +40,8 @@ DataForSEO covers both major app stores for app store optimization (ASO). The Ap
 
 ## Cost & method notes
 - App Data endpoints are Standard: charge only for setting the task; results free for 30 days; Normal/High priority. `app_searches` billing differs by store: Google Play bills per SERP of up to 30 results, Apple bills per SERP of up to 100 results. See [[cap-task-vs-live-execution]].
-- Labs app endpoints are Live-only POST against the pre-indexed database (example tasks around $0.011), cheaper than a live store scrape. See [[dec-labs-vs-live-apis]].
-- 2000 calls/min; App Data 100 tasks/POST; Labs 30 simultaneous requests. See [[cap-rate-limits-throughput]].
+- Labs app endpoints are Live-only POST against the pre-indexed database ($0.012 per task + $0.00012 per item), cheaper than a live store scrape. See [[dec-labs-vs-live-apis]].
+- 10000 calls/min; App Data 100 tasks/POST; Labs 30 simultaneous requests. See [[cap-rate-limits-throughput]].
 
 ## When to use / how it fits
 - ASO and product research blending App Data reviews with Labs keyword ranks: [[play-ecommerce-product-research]].

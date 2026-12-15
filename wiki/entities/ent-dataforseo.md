@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: market
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, vendor, market, pricing]
 related:
   - "[[ent-dataforseo-mcp-server]]"
@@ -35,7 +35,7 @@ DataForSEO is a programmatic data provider, not a dashboard SaaS. It runs its ow
 ## Pricing philosophy
 - Pure pay-as-you-go: deposit and pay per request/result, no seats. $50 minimum deposit; $1 free credit at signup usable for an unlimited period.
 - Pricing at scale: Standard-Normal Google SERP at $0.0006 (~$600 per 1M SERPs); Live at $0.002 (~$2,000 per 1M).
-- 2,000 requests/minute rate limit ([[cap-rate-limits-throughput]]).
+- 10,000 requests/minute rate limit (raised from 2000 on 2026-10-19 per the DataForSEO updates feed) ([[cap-rate-limits-throughput]]).
 - See [[cap-queue-priority-cost-model]] for the per-result vs per-request billing model and the `cost` field.
 
 ## Trust / adoption
@@ -56,7 +56,7 @@ DataForSEO is a programmatic data provider, not a dashboard SaaS. It runs its ow
 
 ## Quick facts
 - $50 minimum deposit, $1 free credit at signup, no per-seat fee.
-- 2,000 requests/minute; Standard task results retained 30 days, re-collectable at no extra charge.
+- 10,000 requests/minute; Standard task results retained 30 days, re-collectable at no extra charge.
 - 12 API modules under one v3 envelope, from SERP and Keywords Data to Backlinks, OnPage, and AI Optimization.
 - Delivered as structured JSON; usable in production via the official Python client, the MCP server, or no-code nodes (n8n/Make/Zapier).
 

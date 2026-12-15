@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: app-data
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, app-data, aso]
 related:
   - "[[plat-app-stores]]"
@@ -46,7 +46,7 @@ App result objects expose `app_id`, `title`, `developer`, `url`, `icon`, a `rati
 
 ## Cost & method notes
 - Task endpoints (`app_searches`, `app_list`, `app_info`, `app_reviews`) charge at POST and allow free retrieval within 30 days. `app_searches` billing differs by store: Google Play bills per SERP of up to 30 results (so `depth: 60` is two SERPs and twice the cost), while Apple bills per SERP of up to 100 results (so `depth: 200` is two SERPs). See [[cap-task-vs-live-execution]].
-- `app_listings` is Live and billed per request (the docs cite a Google Play example around $0.11 per request); Apple `app_listings` is a separate Live endpoint priced differently. One task per POST.
+- `app_listings` is Live and billed per request at $0.10 per task + $0.001 per item for both Google Play and Apple `app_listings` (pricing page, 2026-12-15). One task per POST.
 - Priority 2 costs more than priority 1. See [[cap-queue-priority-cost-model]].
 
 ## When to use / how it fits
@@ -55,7 +55,7 @@ Use `app_searches` and `app_info` for ASO keyword-rank and competitor monitoring
 ## Gotchas / limits
 - `app_listings` (database index) differs from `app_searches` (live keyword SERP): the listing endpoint has no relevance ranking and filters/sorts by catalog fields, useful for discovery, not keyword position.
 - `depth` granularity differs by store: Google Play uses multiples of 30 (each 30 results is a separately billed SERP), Apple uses multiples of 100 (each 100 results is a separately billed SERP). Do not assume Apple mirrors Google Play.
-- 2000 calls/min, max 100 tasks per Task POST, but one task per `app_listings` Live POST.
+- 10000 calls/min, max 100 tasks per Task POST, but one task per `app_listings` Live POST.
 - Encode special characters in `keyword` (%25 for "%", %2B for "+"); validate categories/locations/languages with the helper endpoints.
 - App ids differ by store: the App Store uses a numeric id while Google Play uses a package name (for example `org.telegram.messenger`); passing the wrong format returns no app.
 - `installs` is a display string (for example "1,000,000+") while `installs_count` is the exact integer; use the integer for any math.

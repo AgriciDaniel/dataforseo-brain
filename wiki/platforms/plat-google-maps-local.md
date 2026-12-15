@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: serp
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, platform, local-seo, business-data]
 related:
   - "[[cap-serp-google-verticals]]"
@@ -56,7 +56,7 @@ The local surface spans two DataForSEO modules. The SERP API reads the live rank
 ## Gotchas / limits
 - Mobile caps Maps at 20 results and Local Finder at 10; pin `device` and `location_coordinate` for reproducible grids.
 - Profile data is only as fresh as the last crawl; `datetime` records when it was captured.
-- 2000 calls/min; 100 tasks/POST (1 for Live). See [[cap-rate-limits-throughput]].
+- 10000 calls/min; 100 tasks/POST (1 for Live). See [[cap-rate-limits-throughput]].
 - `place_id` and `cid` are the reliable join keys across Maps, Reviews, and Q&A; keyword-only lookups can drift.
 
 ## Related

@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: keywords
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, keywords, data-source, google-ads]
 related:
   - "[[cap-keywords-data-api]]"
@@ -56,9 +56,9 @@ Google Ads Keyword Planner (GKP) is the upstream search-volume source behind [[c
 - This is the same problem every SEO tool faces; DataForSEO's answer is to expose both the raw and the refined number and let you choose.
 
 ## Cost signal (this brain's runs)
-- `keywords_data/google_ads/search_volume/live` cost $0.075 for two keywords; `keywords_data/google_ads/keywords_for_site/live` cost $0.075 for ~1,921 returned results.
-- Google Ads keyword calls are roughly an order of magnitude pricier than equivalent Labs lookups (~$0.0105), so route deliberately.
-- Bing Ads volume (`keywords_data/bing/search_volume`) is a parallel upstream source and was observed at $0.075 per call, the same tier as Google Ads volume.
+- Google Ads endpoints cost a flat $0.09 per Live task or $0.06 per Standard task, whatever the keyword or result count (up to 1000 keywords per task) (pricing page, 2026-12-15).
+- Google Ads keyword calls are roughly an order of magnitude pricier than equivalent Labs lookups ($0.012 + $0.00012 per item), so route deliberately.
+- Bing Ads volume (`keywords_data/bing/search_volume`) is a parallel upstream source and costs $0.06 Standard and $0.09 Live per task, the same tier as Google Ads volume.
 - Because both Google Ads and Bing Ads feeds carry this cost tier, push high-volume keyword discovery to the pre-indexed Labs engine and reserve the Ads endpoints for authoritative spot checks.
 
 ## Related

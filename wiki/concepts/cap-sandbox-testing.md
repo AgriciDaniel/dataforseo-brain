@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: platform
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, platform, sandbox]
 related:
  - "[[cap-platform-architecture]]"
@@ -44,7 +44,7 @@ The sandbox is the zero-cost foundation of the cost-optimization playbook: build
 Use during development and CI to validate request shape, parse logic, and webhook receivers before any billed call. It is step one of [[dec-cost-control-strategy]] and [[play-cost-optimized-pipeline]], and the safest way to learn [[cap-task-vs-live-execution]] and [[cap-webhooks-pingback-postback]].
 
 ## Gotchas / limits
-- Same rate limits as production: 2000 API calls/min, 100 tasks/POST (1 for Live). See [[cap-rate-limits-throughput]].
+- Same rate limits as production: 10000 API calls/min (raised from 2000 on 2026-10-19 per the DataForSEO updates feed), 100 tasks/POST (1 for Live). See [[cap-rate-limits-throughput]].
 - Data is dummy: validate structure and plumbing, not data accuracy or business logic that depends on real values.
 - 40404 means no prepared sandbox data exists for that exact request - adjust the request or test that path in production with the $1 credit.
 - Webhook testing works in sandbox, but real result payloads differ from dummy ones.
@@ -54,7 +54,7 @@ Use during development and CI to validate request shape, parse logic, and webhoo
 - Supports both Standard task-based and Live endpoints, plus `pingback_url` and `postback_url`.
 - Response structure and field names are production-identical; only the data is dummy.
 - Same auth credentials as production. See [[cap-authentication-security]].
-- Same rate limits as production: 2000 calls/min, 100 tasks/POST (1 for Live). See [[cap-rate-limits-throughput]].
+- Same rate limits as production: 10000 API calls/min (raised from 2000 on 2026-10-19 per the DataForSEO updates feed), 100 tasks/POST (1 for Live). See [[cap-rate-limits-throughput]].
 - Status codes behave as in production (20000/20100 on success). See [[cap-status-error-codes]].
 - 40404 ("Sandbox missing prepared data") signals no prepared data for that exact request.
 - Use it to learn execution modes before paying. See [[cap-task-vs-live-execution]].

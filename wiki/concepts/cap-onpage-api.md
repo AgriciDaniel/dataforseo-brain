@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: onpage
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, onpage, technical-seo]
 related:
   - "[[cap-task-vs-live-execution]]"
@@ -48,7 +48,7 @@ The summary reports crawl state via `crawl_progress`, `crawl_status` (`max_crawl
 
 ## Cost & method notes
 - OnPage is primarily queue/task-based: POST charges immediately, then `tasks_ready` and every retrieval endpoint return `cost: 0`. See [[cap-task-vs-live-execution]].
-- Billing is per page crawled. The cost log shows `/v3/on_page/instant_pages` at $0.000125 per result.
+- Billing is per page crawled. Crawl pages and `/v3/on_page/instant_pages` cost $0.00015 each; Lighthouse $0.005 per task; page_screenshot $0.0048 (pricing page, 2026-12-15).
 - `load_resources`, `enable_javascript`, `enable_browser_rendering`, `custom_js`, and `calculate_keyword_density` each add cost; the Lighthouse sub-API is billed separately.
 - Crawl depth and rendering options are the main cost levers; see [[cap-queue-priority-cost-model]] and [[cap-result-tiers-regular-advanced-html]].
 
@@ -56,7 +56,7 @@ The summary reports crawl state via `crawl_progress`, `crawl_status` (`max_crawl
 OnPage is the spine of [[play-technical-site-audit]] (crawl -> summary -> duplicates/redirects/non-indexable -> Lighthouse -> fix list) and contributes to [[play-cost-optimized-pipeline]] when paired with webhooks. Use Instant Pages for spot checks and the queue for full-site crawls. Route jobs via [[dec-which-api-for-which-job]] and weigh queue vs live via [[dec-live-vs-standard-vs-priority]].
 
 ## Gotchas / limits
-- 2000 API calls/min, max 100 tasks per POST, max 30 simultaneous requests; Instant Pages allows max 20 tasks per request and no more than 5 identical domains per request.
+- 10000 API calls/min (raised from 2000 on 2026-10-19 per the DataForSEO updates feed), max 100 tasks per POST, max 30 simultaneous requests; Instant Pages allows max 20 tasks per request and no more than 5 identical domains per request.
 - Task results are retained for 30 days; raw HTML for 7 days; completed tasks sit in `tasks_ready` up to 3 days.
 - `enable_browser_rendering` requires both `enable_javascript` and `load_resources`; `store_raw_html`, `calculate_keyword_density`, and `validate_micromarkup` must be set at task_post or their reports return nothing.
 - Duplicate content uses SimHash with a 0-10 similarity scale (default threshold 6); a 1-page crawl disables sitewide checks unless `force_sitewide_checks` is set.

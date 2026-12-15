@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: labs
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, labs, keyword-research]
 related:
   - "[[cap-labs-competitor-research]]"
@@ -49,15 +49,15 @@ Labs is DataForSEO's analytical layer that queries a pre-indexed database rather
 Each item carries `keyword_info.search_volume`, `keyword_info.competition`, `keyword_info.competition_level` (LOW/MEDIUM/HIGH), and `keyword_info.cpc`. Difficulty arrives as `keyword_properties.keyword_difficulty` and grouping as `keyword_properties.core_keyword`. Intent is `search_intent_info.main_intent`. Link context comes via `avg_backlinks_info.backlinks` and `avg_backlinks_info.referring_domains`, and SERP weight via `serp_info.se_results_count`. Clickstream and Bing-normalized variants appear as `keyword_info_normalized_with_clickstream.search_volume` and `keyword_info_normalized_with_bing.search_volume`. App endpoints add `items[].ranked_serp_element.serp_item.rank_absolute`.
 
 ## Cost & method notes
-- All endpoints are Live/synchronous; billing is per request. The live cost log shows keyword_ideas, keyword_suggestions, related_keywords, keywords_for_site, and amazon related_keywords at $0.0105; keyword_overview, bulk_keyword_difficulty, amazon bulk_search_volume, and historical_keyword_data at $0.0101; and search_intent at $0.0011.
+- All endpoints are Live/synchronous; billing is $0.012 per task + $0.00012 per returned item for the Labs endpoints here; search_intent is $0.012 per task + $0.00012 per keyword (pricing page, 2026-12-15).
 - `include_clickstream_data: true` doubles the cost where supported. Bulk difficulty and search intent have no clickstream option.
-- Labs is cheaper than live [[cap-keywords-data-api]] volume calls (which cost $0.075 per request in the same log) but the figures derive from a pre-indexed database. See [[dec-labs-vs-live-apis]].
+- Labs is cheaper than live [[cap-keywords-data-api]] volume calls (Google Ads: $0.06 Standard, $0.09 Live per task) but the figures derive from a pre-indexed database. See [[dec-labs-vs-live-apis]].
 
 ## When to use / how it fits
 This is the engine of [[play-keyword-research-workflow]] (seed -> ideas/related -> difficulty/intent -> prioritize) and feeds [[play-content-strategy-brief]] and [[play-ecommerce-product-research]]. For job-to-endpoint routing use [[dec-which-api-for-which-job]]. Google Ads metrics here trace back to [[ent-google-ads-keyword-planner]], and clickstream-normalized volumes to [[ent-clickstream-data]].
 
 ## Gotchas / limits
-- 2000 API calls/min, max 30 simultaneous requests across Labs.
+- 10000 API calls/min (raised from 2000 on 2026-10-19 per the DataForSEO updates feed), max 30 simultaneous requests across Labs.
 - App keyword endpoints support US location and English language only; app ids are numeric for the App Store and package-name format for Google Play.
 - Amazon related_keywords covers US, Egypt, Saudi Arabia, and UAE; amazon bulk_search_volume covers a broader set of 16 marketplaces (US, UK, CA, AU, DE, FR, IT, ES, NL, AT, IN, MX, SG, EG, SA, UAE).
 - `offset` is not recommended past 10000 results; switch to `offset_token`.

@@ -5,7 +5,7 @@
 [![Live docs](https://img.shields.io/badge/docs-live%20site-3b82f6)](https://agricidaniel.github.io/dataforseo-brain/)
 [![Watch on YouTube](https://img.shields.io/badge/▶%20watch-on%20YouTube-red?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=svD6nQNQDMM)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![Notes](https://img.shields.io/badge/wiki%20notes-76-3b82f6)](wiki/index.md)
+[![Notes](https://img.shields.io/badge/wiki%20notes-71-3b82f6)](wiki/index.md)
 [![Modules](https://img.shields.io/badge/API%20modules-12-4caf50)](wiki/concepts/cap-platform-architecture.md)
 [![Endpoints](https://img.shields.io/badge/endpoints-~200%2B-4caf50)](wiki/index.md)
 [![Links](https://img.shields.io/badge/wikilinks-0%20dead-success)](wiki/index.md)
@@ -35,7 +35,7 @@
 
 - **Pick the right call, the first time.** A 12-module, ~200+ endpoint surface is easy to get wrong. The brain routes job to endpoint and flags the cost footguns (Live vs Standard, depth, priority).
 - **Current, not stale.** Built from a one-shot scrape, then hardened against the live API and the 2026 changelog (API v2 closure, AI Mode endpoints, MCP 2.9.9, the AI Optimization API).
-- **Connected, not flat.** 76 interlinked notes (avg 28 wikilinks each, zero dead links) so you navigate by concept, surface, workflow, and decision, not by scrolling docs.
+- **Connected, not flat.** 71 interlinked notes (avg 28 wikilinks each, zero dead links) so you navigate by concept, surface, workflow, and decision, not by scrolling docs.
 
 ## Who this is for
 
@@ -112,7 +112,7 @@ An orchestrated, source-cited pipeline (a watcher thread plus parallel secretari
 - **71 notes, avg 82 lines, avg 28 wikilinks, 0 dead links, 0 orphans** (independently lint-verified).
 - **Live-verified 2026-06-26** against the production API (43 endpoints exercised; real costs recorded in the cost ledger).
 - **Adapter tests green** (importer, synthesis, renderer, malformed-input) plus a deterministic demo vault.
-- **Honest gaps documented:** the Backlinks API and AI Optimization LLM Mentions require separate dashboard subscriptions (re-verified 2026-06-26, not removed); those modules are covered from official docs.
+- **Honest gaps documented:** the Backlinks API and AI Optimization LLM Mentions are pay-as-you-go since 2026-07-01, with no subscription. The first live test pass ran before that change, so those modules are covered mainly from official docs plus a small live re-probe on 2026-07-08.
 
 ## Staying current
 
@@ -139,7 +139,7 @@ DataForSEO Brain/
 
 ## Roadmap
 
-- Capture live Backlinks and LLM Mentions fixtures once those subscriptions are enabled.
+- Capture a full set of live Backlinks and LLM Mentions fixtures.
 - Add a scheduled monthly drift-check that re-runs the live verification and flags changes.
 - Expand the adapter chain with per-module synthesizers (SERP opportunities, backlink toxicity).
 

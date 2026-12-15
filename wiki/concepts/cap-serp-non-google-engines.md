@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: serp
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, serp, engines]
 related:
   - "[[cap-serp-api]]"
@@ -40,13 +40,13 @@ Beyond Google, the SERP API scrapes six more engines, each under `/v3/serp/{engi
 | device / os | desktop or mobile across engines |
 | target / stop_crawl_on_match | Bing and Yahoo domain filtering and early-stop |
 | id | required for task_get on Baidu, Seznam, Naver (UUID) |
-| calculate_rectangles | Bing and Seznam pixel positions (+$0.002 on Bing) |
+| calculate_rectangles | Bing and Seznam pixel positions (+1 base price) |
 
 ## Response / what you get back
 The envelope and `result[] -> items[]` structure matches Google. Organic items across engines carry `type`, `rank_group`, `rank_absolute`, `page`, `position`, `xpath`, `domain`, `title`, `url`, `description`, and optional `rating`, `price`, `links`, and `rectangle`. YouTube items instead carry video/channel/playlist identifiers and stats. Each result lists its `item_types`, `se_results_count`, `items_count`, and (where paged) `pages_count`.
 
 ## Cost & method notes
-- Bing, YouTube, Yahoo Live Advanced are billed at $0.002 per result in the cost log.
+- Bing, YouTube and Yahoo Live Advanced are billed at $0.002 per SERP (pricing page, 2026-12-15).
 - Baidu and Seznam charge only at task posting; task_get retrieval is free and results are retained 30 days. Naver task results also persist 30 days. See [[cap-task-vs-live-execution]] and [[cap-queue-priority-cost-model]].
 - Result depth (regular vs advanced vs html) follows [[cap-result-tiers-regular-advanced-html]]; Bing and Yahoo expose all three, YouTube and Naver expose advanced.
 
@@ -57,7 +57,7 @@ Bing underpins [[plat-bing-search]] and pairs with Bing Ads keyword data; YouTub
 - Baidu and Seznam have no Live endpoint; plan for the queue and 30-day retention.
 - YouTube returns blocks rather than a flat result count, so `block_depth` is the lever.
 - Yahoo SERPs can return fewer than 10 results; default depth is 6.
-- All engines share the 2000 calls/min limit; non-Google feature coverage is thinner than Google's, so expect fewer element types per SERP.
+- All engines share the 10000 calls/min limit; non-Google feature coverage is thinner than Google's, so expect fewer element types per SERP.
 
 ## Related
 - [[cap-serp-api]]

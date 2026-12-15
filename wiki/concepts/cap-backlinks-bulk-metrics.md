@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: backlinks
 status: stable
 created: 2026-06-26
-updated: 2026-07-08
+updated: 2026-12-15
 tags: [dataforseo, backlinks, bulk]
 related:
   - "[[cap-backlinks-api]]"
@@ -44,7 +44,7 @@ Each endpoint returns a compact, target-keyed row. `bulk_ranks` returns `target`
 
 ## Cost & method notes
 - Live/synchronous and pay-as-you-go. In the 2026-06-26 cost log, `bulk_ranks` and `bulk_spam_score` returned status `40204` with `cost: 0.0` while the module was still gated. After the 2026-07-01 pay-as-you-go move, `bulk_ranks` was re-probed on 2026-07-08 and returned `20000 Ok` with real data in `.raw/sources/dataforseo-research/backlinks/fixtures/bulk_ranks-live.json`.
-- The economic case: one bulk call covers up to 1000 targets, versus 1000 separate per-target calls. At the 2000 calls/min and 30-simultaneous ceiling, bulk keeps you well under rate limits and cuts request count by up to 1000x. See [[cap-queue-priority-cost-model]] and [[dec-cost-control-strategy]].
+- The economic case: one bulk call covers up to 1000 targets, versus 1000 separate per-target calls. At the 10000 calls/min and 30-simultaneous ceiling, bulk keeps you well under rate limits and cuts request count by up to 1000x. See [[cap-queue-priority-cost-model]] and [[dec-cost-control-strategy]].
 
 ## When to use / how it fits
 Reach for bulk metrics when you have a list and want a score, not a deep profile: prospect screening, competitor scoreboards, and the early "score everything" step of [[play-backlink-audit]] and [[play-competitor-gap-analysis]]. When a single target then needs a deep dive, switch to [[cap-backlinks-api]]. This pattern is a worked example in [[play-cost-optimized-pipeline]]; route jobs via [[dec-which-api-for-which-job]].

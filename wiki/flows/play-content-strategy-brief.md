@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: content-analysis
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, serp, labs, content-analysis]
 related:
   - "[[cap-serp-api]]"
@@ -41,9 +41,9 @@ A content topic is selected and needs a brief: a new article in a cluster, a ref
 7. Assemble the brief: target keyword + subtopics to cover, the questions (PAA) to answer, SERP features to win, recommended depth/format from competitor analysis, intent, and a tone/angle informed by sentiment.
 
 ## Cost & cadence
-- SERP `live/advanced` bills $0.002/request (cost-log). Run a few queries per topic (main keyword + a couple of variants).
-- Labs ideation bills about $0.0105/request; `top_searches` $0.0105; `search_intent` about $0.0011 (cost-log).
-- Content Analysis is Live-only and pricier per call: the cost-log shows `search` at $0.02015 and `summary` at $0.02003; budget accordingly and cache results.
+- SERP `live/advanced` bills $0.002/request. Run a few queries per topic (main keyword + a couple of variants).
+- Labs ideation, `top_searches` and `search_intent` bill $0.012 per task + $0.00012 per item (pricing page, 2026-12-15).
+- Content Analysis is Live-only and pricier per call: `search` costs $0.024 + $0.000036 per row and `summary` $0.024 (pricing page, 2026-12-15); budget accordingly and cache results.
 - Cadence: per content brief (on demand). Refresh the SERP scrape near publish time since live SERPs move.
 
 ## Output

@@ -6,8 +6,8 @@ Backlinks and LLM Mentions access was re-verified live on 2026-07-08.
 
 ## Refresh Cadence
 Monthly for endpoint, parameter, and pricing drift; re-verify cost and authentication facts before
-every release. Pricing figures below are live-observed on 2026-06-26; DataForSEO adjusted rates across
-selected APIs on 2026-07-01, so refresh exact figures before scaling.
+every release. Prices below are DataForSEO's list prices, checked on 2026-12-15; other rows keep
+their own retrieval date.
 
 ## Required Source Standard
 Use official, primary, vendor, or API documentation first. Record URL, retrieval date, version,
@@ -25,26 +25,27 @@ deprecation notes, and confidence.
 ## Throughput and retention
 | Item | Current value | URL | Retrieved | Confidence |
 |---|---|---|---:|---|
-| Rate limit | 2000 API calls per minute | https://docs.dataforseo.com/v3/appendix/errors/ | 2026-06-26 | high |
+| Rate limit | 10000 API calls per minute | https://docs.dataforseo.com/v3/appendix/errors/ | 2026-12-15 | high |
 | Simultaneous requests | 30 | https://docs.dataforseo.com/v3/appendix/errors/ | 2026-06-26 | high |
 | Tasks per POST array | up to 100 (1 for Live) | https://docs.dataforseo.com/v3/appendix/errors/ | 2026-06-26 | high |
 | Live timeout | 120 seconds | https://docs.dataforseo.com/v3/appendix/errors/ | 2026-06-26 | high |
 | Retention | 30 days standard; raw HTML 7 days; Live not stored | https://docs.dataforseo.com/v3/appendix/sandbox/ | 2026-06-26 | high |
 
-## Cost model (verified live 2026-06-26, cheapest variants)
-| Endpoint family | Observed live cost (USD) | URL | Retrieved | Confidence |
+## Cost model (list prices, checked 2026-12-15)
+| Endpoint family | List price (USD) | URL | Retrieved | Confidence |
 |---|---|---|---:|---|
-| DataForSEO Labs (most live endpoints) | ~0.0101-0.0105 per call | https://dataforseo.com/pricing | 2026-06-26 | high |
-| Labs search_intent | ~0.0011 per call | https://dataforseo.com/pricing | 2026-06-26 | high |
-| SERP Google/Bing organic Live Advanced (depth 10) | ~0.0020 per call | https://dataforseo.com/pricing | 2026-06-26 | high |
-| Keywords Data Google Ads (search_volume / keywords_for_site) | ~0.075 per call | https://dataforseo.com/pricing | 2026-06-26 | high |
-| Keywords Data clickstream search volume | ~0.15 per call | https://dataforseo.com/pricing | 2026-06-26 | high |
-| Domain Analytics whois overview | ~0.101 per call | https://dataforseo.com/pricing | 2026-06-26 | high |
-| Content Analysis search/summary | ~0.020 per call | https://dataforseo.com/pricing | 2026-06-26 | high |
-| OnPage instant_pages | ~0.0001 per page | https://dataforseo.com/pricing | 2026-06-26 | high |
+| DataForSEO Labs (most live endpoints) | 0.012 per task + 0.00012 per item | https://dataforseo.com/pricing/dataforseo-labs/dataforseo-google-api | 2026-12-15 | high |
+| Labs search_intent | 0.012 per task + 0.00012 per keyword | https://dataforseo.com/pricing/dataforseo-labs/dataforseo-google-api | 2026-12-15 | high |
+| SERP Google/Bing organic Live Advanced (depth 10) | 0.002 per SERP | https://dataforseo.com/pricing/serp/google-organic-serp-api | 2026-12-15 | high |
+| Keywords Data Google Ads (search_volume / keywords_for_site) | 0.06 Standard, 0.09 Live per task | https://dataforseo.com/pricing/keywords-data/google-ads | 2026-12-15 | high |
+| Keywords Data clickstream search volume | 0.18 per task | https://dataforseo.com/pricing/keywords-data/clickstream-api-pricing | 2026-12-15 | high |
+| Domain Analytics whois overview | 0.12 per task + 0.0012 per domain | https://dataforseo.com/pricing/domain-analytics-api/domain-analytics-whois-api | 2026-12-15 | high |
+| Content Analysis search/summary | 0.024 per task (search adds 0.000036 per row) | https://dataforseo.com/pricing/content-analysis-api/content-analysis | 2026-12-15 | high |
+| OnPage instant_pages | 0.00015 per page | https://dataforseo.com/pricing/on-page/onpage-api | 2026-12-15 | high |
+| Backlinks API | 0.024 per request + 0.000036 per row | https://dataforseo.com/pricing/backlinks/backlinks | 2026-12-15 | high |
 | Account minimum deposit | 50.00 pay-as-you-go | https://dataforseo.com/pricing | 2026-06-26 | high |
 
-Full per-call ledger: `.raw/sources/dataforseo-research/_cost-log.json` (39 endpoints tested live, total spend $0.85 of a $5 cap).
+Full per-call ledger from before the 2026-07-01 price change: `.raw/sources/dataforseo-research/_cost-log.json` (39 endpoints tested live, total spend $0.85 of a $5 cap).
 
 ## Access notes observed during live testing
 The Backlinks API and the AI Optimization LLM Mentions endpoints returned status 40204 on 2026-06-26,
