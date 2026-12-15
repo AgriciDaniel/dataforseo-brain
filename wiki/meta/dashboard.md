@@ -4,7 +4,7 @@ title: "DataForSEO Brain - Operator Dashboard"
 domain: dataforseo
 status: stable
 created: 2026-06-26
-updated: 2026-07-08
+updated: 2026-12-15
 tags: [dataforseo, meta, dashboard, health]
 ---
 
@@ -46,18 +46,18 @@ Every module has a capability concept note, raw endpoint docs, and (where access
 | AI Optimization | [[cap-ai-optimization-api]], [[cap-llm-mentions-visibility]] | LLM Responses live (4 models); LLM Mentions search live 2026-07-08 |
 | Databases | [[cap-databases]] | documented (bulk delivery) |
 
-## Cost cheat-sheet (live-observed 2026-06-26)
+## Cost cheat-sheet (list prices, 2026-12-15)
 | Tier | Example | Cost |
 |---|---|---|
-| Cheapest | OnPage instant_pages | ~$0.0001 |
-| Cheap | DataForSEO Labs | ~$0.0011-0.0105 |
-| Cheap | SERP Live Advanced (depth 10) | ~$0.0020 |
-| Medium | Content Analysis | ~$0.020 |
-| Higher | Keywords Data Google Ads ([[ent-google-ads-keyword-planner]]) | ~$0.075 |
-| Higher | Whois overview | ~$0.101 |
-| Highest tested | Clickstream search volume ([[ent-clickstream-data]]) | ~$0.150 |
+| Cheapest | OnPage instant_pages | $0.00015 |
+| Cheap | DataForSEO Labs | $0.012 + $0.00012 per item |
+| Cheap | SERP Live Advanced (depth 10) | $0.002 |
+| Medium | Content Analysis | $0.024 per task (search adds $0.000036 per row) |
+| Higher | Keywords Data Google Ads ([[ent-google-ads-keyword-planner]]) | $0.06 Standard, $0.09 Live |
+| Higher | Whois overview | $0.12 + $0.0012 per item |
+| Highest listed here | Clickstream search volume ([[ent-clickstream-data]]) | $0.18 |
 
-Full ledger: `.raw/sources/dataforseo-research/_cost-log.json`; 2026-07-08 Backlinks and LLM Mentions re-probe ledger: `.raw/sources/dataforseo-research/_cost-log-2026-07-08-reprobe.json`. Strategy: [[dec-cost-control-strategy]].
+Recorded test costs from before the 2026-07-01 price change: `.raw/sources/dataforseo-research/_cost-log.json`; 2026-07-08 Backlinks and LLM Mentions re-probe ledger: `.raw/sources/dataforseo-research/_cost-log-2026-07-08-reprobe.json`. Strategy: [[dec-cost-control-strategy]].
 
 ## Substance-gate status (targets the audit enforces)
 - Wiki notes: 63 content notes + hubs, avg 83 lines, every note >= 8 wikilinks. Gate: avg >= 80 lines, >= 8 links.

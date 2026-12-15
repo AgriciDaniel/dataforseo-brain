@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: keywords
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, keywords, labs]
 related:
   - "[[cap-keywords-data-api]]"
@@ -42,9 +42,9 @@ A topic, product, or page needs a keyword universe: a new content cluster, a PPC
 8. Hand the scored list to [[play-content-strategy-brief]] or a PPC build.
 
 ## Cost & cadence
-- Labs ideation/expansion endpoints bill about $0.0105 per request (cost-log: keyword_ideas, keyword_suggestions, related_keywords, ranked_keywords all $0.0105).
-- Labs analytical endpoints bill about $0.0101 (keyword_overview, bulk_keyword_difficulty); search_intent is cheapest at about $0.0011 (cost-log: $0.0011).
-- Keywords Data Google Ads endpoints bill per request regardless of keyword count; the cost-log shows `search_volume` and `keywords_for_site` at $0.075 each.
+- Labs ideation/expansion endpoints (keyword_ideas, keyword_suggestions, related_keywords, ranked_keywords) bill $0.012 per task + $0.00012 per item (pricing page, 2026-12-15).
+- Labs analytical endpoints (keyword_overview, bulk_keyword_difficulty) and search_intent bill at the same rate, search_intent per keyword.
+- Keywords Data Google Ads endpoints bill per request regardless of keyword count: $0.06 Standard, $0.09 Live (pricing page, 2026-12-15).
 - Cadence: run on demand per topic. Volume/difficulty/intent change slowly, so a monthly refresh is plenty; Labs is Live-only so results return in roughly 1 second.
 
 ## Output

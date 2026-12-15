@@ -4,7 +4,7 @@ title: "DataForSEO Brain - Hot / Current Context"
 domain: dataforseo
 status: stable
 created: 2026-06-26
-updated: 2026-07-08
+updated: 2026-12-15
 tags: [dataforseo, hot, context]
 ---
 
@@ -22,8 +22,8 @@ tags: [dataforseo, hot, context]
   (`_cost-log-2026-07-08-reprobe.json`). See [[cap-backlinks-api]] and [[cap-llm-mentions-visibility]].
 - `40204` ("subscription required") is now effectively **legacy** for these two modules; a pay-as-you-go
   account no longer receives it for Backlinks or LLM Mentions.
-- The same 2026-07-01 update also **adjusted rates across selected APIs** (a broader repricing). Per-endpoint
-  price figures in the brain are due a refresh and should not be treated as exact until re-audited.
+- The same 2026-07-01 update also **adjusted rates across selected APIs** (a broader repricing). The main
+  price figures in the brain were updated to the published list prices on **2026-12-15**.
 
 ## As built and first verified (2026-06-26)
 - The brain was built and live-verified against the production API on **2026-06-26**. A $5-capped
@@ -32,7 +32,7 @@ tags: [dataforseo, hot, context]
   LLM Mentions** returned `40204` (then still gated). That gate was **removed 2026-07-01** (see the
   block above); both modules are now directly usable. LLM Responses (ChatGPT/Claude/Gemini/Perplexity)
   were already pay-as-you-go accessible. See [[cap-backlinks-api]] and [[cap-llm-mentions-visibility]].
-- The cheapest data tier is **DataForSEO Labs** (~$0.01/call). The biggest avoidable cost is using
+- **DataForSEO Labs** is the cheapest way to get bulk keyword and domain data ($0.012 per task + $0.00012 per item). The biggest avoidable cost is using
   **Live** when **Standard** would do; see [[dec-live-vs-standard-vs-priority]] and [[dec-cost-control-strategy]].
 
 ## Recent platform changes (2026)
@@ -65,8 +65,8 @@ Newest first. Dates are the official DataForSEO update publication dates (source
 
 ## Open questions / watch list
 - AI Optimization (LLM Mentions) coverage is narrower than marketing implies and changes fast; re-verify monthly. See [[cap-ai-optimization-api]].
-- Pricing and rate limits drift; the figures in [[cap-queue-priority-cost-model]] and the source-ledger `refresh_due` are set to 2026-07-26.
-- Backlinks + LLM Mentions now have **authentic live fixtures** (captured 2026-07-08 after the pay-as-you-go move); the earlier "documented shapes only" caveat no longer applies. Broader per-endpoint repricing from 2026-07-01 is not yet fully re-audited.
+- Pricing and rate limits drift; the figures in [[cap-queue-priority-cost-model]] and the source-ledger `refresh_due` need a monthly check. Last price check: 2026-12-15.
+- Backlinks + LLM Mentions now have **authentic live fixtures** (captured 2026-07-08 after the pay-as-you-go move); the earlier "documented shapes only" caveat no longer applies. List prices were rechecked 2026-12-15.
 
 ## Recently added
 - **SEOus dashboard coupling (2026-06-26):** new hub [[DataForSEO Brain Home]] + fan-out

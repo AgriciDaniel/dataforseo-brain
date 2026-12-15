@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: platform
 status: stable
 created: 2026-06-26
-updated: 2026-07-08
+updated: 2026-12-15
 tags: [dataforseo, decision, routing, module-map]
 related:
   - "[[cap-platform-architecture]]"
@@ -25,10 +25,10 @@ DataForSEO exposes 12 modules under one v3 envelope ([[cap-platform-architecture
 |---|---|---|
 | Read a live ranking SERP for a keyword | SERP API `/v3/serp/google/organic/live/advanced` | Fresh, full structured parse; ~$0.002/live SERP ([[cap-serp-api]]) |
 | Track AI Overview / AI Mode presence | SERP API `ai_overview` element + `/v3/serp/google/ai_mode` | Dedicated AI-search surfaces ([[cap-serp-google-verticals]]) |
-| Get raw search volume / CPC | Keywords Data `/v3/keywords_data/google_ads/search_volume/live` | Google Ads lineage; ~$0.075/call ([[cap-keywords-data-api]]) |
-| Find keyword ideas/suggestions/related | Labs `/v3/dataforseo_labs/google/keyword_ideas/live` (and suggestions, related) | Pre-indexed, ~$0.0105/call ([[cap-labs-keyword-research]]) |
+| Get raw search volume / CPC | Keywords Data `/v3/keywords_data/google_ads/search_volume/live` | Google Ads lineage; $0.09/call Live, $0.06 Standard ([[cap-keywords-data-api]]) |
+| Find keyword ideas/suggestions/related | Labs `/v3/dataforseo_labs/google/keyword_ideas/live` (and suggestions, related) | Pre-indexed, $0.012 + $0.00012 per item ([[cap-labs-keyword-research]]) |
 | Score keyword difficulty in bulk | Labs `/v3/dataforseo_labs/google/bulk_keyword_difficulty/live` | Up to 1,000 keywords per billable task |
-| Classify search intent | Labs `/v3/dataforseo_labs/google/search_intent/live` | Cheap (~$0.0011/call observed) intent labels |
+| Classify search intent | Labs `/v3/dataforseo_labs/google/search_intent/live` | Cheap intent labels, $0.012 + $0.00012 per keyword |
 | Find competitors / ranked keywords / gaps | Labs `serp_competitors`, `ranked_keywords`, `domain_intersection` | Pre-indexed competitor research ([[cap-labs-competitor-research]]) |
 | Estimate domain traffic in bulk | Labs `/v3/dataforseo_labs/google/bulk_traffic_estimation/live` | Up to 1,000 domains per task |
 | Audit a site's on-page health | OnPage API (crawl) + `/v3/on_page/instant_pages` | Crawler + per-URL instant checks ([[cap-onpage-api]]) |

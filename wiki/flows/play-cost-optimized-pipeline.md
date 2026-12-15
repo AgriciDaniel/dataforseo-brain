@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: platform
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, cost, lifecycle]
 related:
   - "[[dec-cost-control-strategy]]"
@@ -32,15 +32,15 @@ Any production integration that will run at volume, or any existing pipeline who
 
 ## Pipeline
 1. Build in the sandbox: switch the host to `sandbox.dataforseo.com/v3/`. Responses are dummy data with production-identical structure and cost $0, so you validate request shape, parsing, and webhook handling for free (rate limits and the 100-task POST cap still apply). New accounts also get a $1 credit for real endpoints.
-2. Route by freshness: if a query does not need the last 24-48h of fresh SERP data, serve it from Labs/Databases, not live SERP. Labs queries a pre-computed index (8B+ keywords) so per-query cost is far lower; the cost-log shows Labs endpoints at about $0.01 vs live SERP at $0.002 but covering far more data per call (e.g. up to 1,000 keywords).
-3. Batch and bulk: use bulk endpoints that return many results per billed task (Labs Bulk Keyword Difficulty and Bulk Traffic Estimation handle up to 1,000 items; Backlinks Bulk Spam Score up to 1,000 targets). For task endpoints, send up to 100 tasks per `task_post` (one billed task each, one HTTP call): 100 tasks/call yields 200,000 tasks/min vs 2,000 with one-per-call.
+2. Route by freshness: if a query does not need the last 24-48h of fresh SERP data, serve it from Labs/Databases, not live SERP. Labs queries a pre-computed index (8B+ keywords) so per-query cost is far lower; Labs endpoints cost $0.012 per task + $0.00012 per item vs live SERP at $0.002, but cover far more data per call (e.g. up to 1,000 keywords).
+3. Batch and bulk: use bulk endpoints that return many results per billed task (Labs Bulk Keyword Difficulty and Bulk Traffic Estimation handle up to 1,000 items; Backlinks Bulk Spam Score up to 1,000 targets). For task endpoints, send up to 100 tasks per `task_post` (one billed task each, one HTTP call): 100 tasks/call yields 1,000,000 tasks/min vs 10,000 with one-per-call.
 4. Prefer Standard over Live: Standard Normal (priority 1) is the cheapest mode. For Google Organic the delta is $0.0006 (Standard Normal) vs $0.0012 (Standard High) vs $0.002 (Live), so Live costs about 3.3x Standard Normal. Reserve Live for genuinely real-time needs; use Standard High for large-scale collection.
 5. Collect via webhooks: set `postback_url` (gzip results) or `pingback_url` (id then `task_get`) to eliminate constant `tasks_ready` polling. Official guidance: pingbacks/postbacks let you work past 1,000 tasks/min and 100,000 tasks/day. Use `webhook_resend` (up to 100 ids, no double charge) to recover misses.
-6. Tune depth and options: keep SERP `depth` at the default 10 (raising it roughly doubles cost per extra 100 results); avoid `include_clickstream_data: true` (doubles Labs cost) and OnPage extras (`enable_javascript`, `load_resources`) unless required.
+6. Tune depth and options: keep SERP `depth` at the default 10 (each extra 10 results adds one base price); avoid `include_clickstream_data: true` (doubles Labs cost) and OnPage extras (`enable_javascript`, `load_resources`) unless required.
 7. Monitor spend: poll `user_data` sparingly (limit 6/min) for `money.balance`, `money.limits`, and `rates.statistics`; set a daily cost limit so runaway jobs hit error 40203 instead of draining the balance.
 
 ## Cost & cadence
-- Reference prices: SERP Standard Normal $0.0006/SERP ($600/1M), Standard High $0.0012, Live $0.002; Labs endpoints about $0.0101-$0.0105/request covering up to 1,000 items; OnPage 10-page crawl about $0.00125; Instant Pages $0.000125/page.
+- Reference prices: SERP Standard Normal $0.0006/SERP ($600/1M), Standard High $0.0012, Live $0.002; Labs endpoints $0.012 per task + $0.00012 per item, up to 1,000 items per request; OnPage 10-page crawl $0.0015; Instant Pages $0.00015/page (pricing page, 2026-12-15).
 - Pay-as-you-go with a $50 minimum deposit; Standard results are re-collectable free for 30 days (HTML 7 days), so do not re-pay for data you already pulled.
 - Apply the levers continuously; review the cost-log and `user_data` statistics weekly.
 

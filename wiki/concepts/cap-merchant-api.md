@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: merchant
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, merchant, ecommerce]
 related:
   - "[[plat-amazon-marketplace]]"
@@ -53,7 +53,7 @@ Merchant is the core of [[play-ecommerce-product-research]] (Amazon/Shopping SER
 
 ## Gotchas / limits
 - Merchant is an add-on; Google Shopping is Standard-only (no Live variant). The 40402 on the live call is a "URL path does not exist" error from calling a non-existent Live path, not an add-on/permission block (those return 40204).
-- 2000 combined POST+GET calls/min; max 100 tasks per POST; task ids valid 30 days.
+- 10000 combined POST+GET calls/min (raised from 2000 on 2026-10-19 per the DataForSEO updates feed); max 100 tasks per POST; task ids valid 30 days.
 - Location/language support varies by marketplace; validate with the locations/languages helpers before posting.
 - Use `product_id` (not ASIN) for Google Shopping detail endpoints; the two engines do not share identifiers.
 - Amazon `asin` lookups return the product plus the ASINs of all its modifications (size, color, variant), so a single call can fan out into a family of related listings.

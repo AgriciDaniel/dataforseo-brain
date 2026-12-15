@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: business-data
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, business-data, local-seo]
 related:
   - "[[plat-google-maps-local]]"
@@ -44,7 +44,7 @@ GMB and review endpoints return `title`, a `rating` object (`rating.value`), `ad
 
 ## Cost & method notes
 - Task endpoints charge at POST and allow free retrieval within 30 days; Live endpoints (Pinterest, Business Listings, Categories Aggregation) charge per request. See [[cap-task-vs-live-execution]] and [[cap-queue-priority-cost-model]].
-- Business Listings is a pre-indexed POI database, so it is cheap: the cost log shows `/v3/business_data/business_listings/search/live` at $0.0103 per request, well below the cost of live GMB or review scrapes.
+- Business Listings is a pre-indexed POI database, so it is cheap: `/v3/business_data/business_listings/search/live` costs $0.012 per task + $0.00036 per item (pricing page, 2026-12-15), well below the cost of live GMB or review scrapes.
 - For real-time profile or review changes, use the live GMB/review scrapers rather than the indexed Business Listings.
 
 ## When to use / how it fits
@@ -53,7 +53,7 @@ Business Data drives [[play-local-seo-tracking]] (Maps/Local Finder ranks plus B
 ## Gotchas / limits
 - Task results expire after 30 days; resubmit to refresh.
 - Business Listings is pre-indexed, not live; if you need current profile state, use the GMB scrapers.
-- 2000 calls/min, max 100 tasks per Task POST (1 for Live); hotels require check-in/check-out dates.
+- 10000 calls/min, max 100 tasks per Task POST (1 for Live); hotels require check-in/check-out dates.
 - Pinterest and Business Listings bill per URL/request; batch carefully to control spend.
 - Business Listings `location_coordinate` is a "lat,lng,radius" triple in kilometres (radius 1 to 100,000 km), so a single call sweeps a geographic circle rather than a named place.
 - GMB lookups accept either a `place_id` or a `cid`; the two are distinct Google identifiers and are not interchangeable across all endpoints.

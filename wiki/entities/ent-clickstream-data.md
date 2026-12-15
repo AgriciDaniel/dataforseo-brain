@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: keywords
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, keywords, clickstream, data-source]
 related:
   - "[[cap-trends-and-clickstream]]"
@@ -26,7 +26,7 @@ Clickstream data is anonymized real-user browsing/search behavior collected from
 - Clickstream-derived enrichment fields on Labs keyword endpoints: `clickstream_keyword_info` (search volume, `gender_distribution`, `age_distribution`, `monthly_searches`) and `keyword_info_normalized_with_clickstream`.
 
 ## Observed cost signal (this brain's runs)
-- `/v3/keywords_data/clickstream_data/dataforseo_search_volume/live` cost $0.15 for one result in the brain's own cost log - by far the priciest single keyword call recorded, versus $0.001 for a `dataforseo_trends/explore` call.
+- `/v3/keywords_data/clickstream_data/dataforseo_search_volume/live` costs $0.18 per task, among the priciest keyword calls, versus $0.0012 for a `dataforseo_trends/explore` call (pricing page, 2026-12-15).
 - Setting `include_clickstream_data: true` on Labs endpoints multiplies request cost by 2.
 - This is why clickstream refinement is an opt-in, deliberate choice rather than a default - see [[dec-cost-control-strategy]].
 
@@ -49,7 +49,7 @@ Clickstream data is anonymized real-user browsing/search behavior collected from
 - These sit alongside the Bing-normalized object so you can compare refinement models per keyword.
 
 ## Why it is the priciest signal
-- Clickstream processing is compute- and panel-data-heavy, which is why the dedicated endpoint cost $0.15 per result in the brain's runs and why Labs clickstream doubles request cost.
+- Clickstream processing is compute- and panel-data-heavy, which is why the dedicated endpoint costs $0.18 per task and why Labs clickstream doubles request cost.
 - Reserve it for prioritization steps where per-keyword precision changes the decision, not for broad discovery.
 
 ## Providers behind the panels

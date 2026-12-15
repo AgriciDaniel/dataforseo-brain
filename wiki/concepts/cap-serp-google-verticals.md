@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: serp
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, serp, google]
 related:
   - "[[cap-serp-api]]"
@@ -22,7 +22,7 @@ Google exposes far more than ten blue links. The SERP API mirrors that with dedi
 
 ## What it covers
 - **Google AI Mode** (`/serp/google/ai_mode/`, launched 2025-07-01): AI-generated overview content with markdown, `ai_overview_reference` source citations, and `ai_overview_shopping` product listings. Advanced and HTML only (no regular). Priced as a separate engine at ~2x standard SERP: $0.0012 Standard / $0.0024 Priority / $0.004 Live per request.
-- **Google AI Overview**: captured inline on Google Organic via SERP Advanced `load_async_ai_overview: true` (+$0.002) and as `ai_overview` element types.
+- **Google AI Overview**: captured inline on Google Organic via SERP Advanced `load_async_ai_overview: true` (+1 base price) and as `ai_overview` element types.
 - **Google Maps** (`/serp/google/maps/`): up to 100 `maps_search` listings (depth max 700; mobile returns 20) with `rating`, `rating_distribution`, `address_info`, `place_id`, `work_hours`, `latitude`/`longitude`, `is_claimed`.
 - **Google Local Finder** (`/serp/google/local_finder/`): `local_pack` businesses, default 20 desktop / 10 mobile, with `min_rating` and `time_filter` (open_now) filters and `cid`.
 - **Google News** (`/serp/google/news/`): `news_search` articles plus grouped `top_stories`, default depth 10 max 200.
@@ -51,7 +51,7 @@ Google exposes far more than ten blue links. The SERP API mirrors that with dedi
 Each vertical returns its own `item_types`. Maps returns `maps_search` and `maps_paid_item`; Local Finder returns `local_pack`; News returns `news_search` and `top_stories`; Images returns `images_search`, `carousel`, `related_searches`; Jobs returns `google_jobs_item`; Autocomplete returns suggestion items; Ads Search returns `ads_search`; Finance returns `google_finance_hero_groups`, `google_finance_news`, `google_finance_market_trends`, and siblings.
 
 ## Cost & method notes
-- Most verticals bill per SERP request at the engine's default result count; deeper requests can add cost. Live Maps and News are billed at $0.002 per result in the cost log.
+- Most verticals bill per SERP request at the engine's default result count; deeper requests can add cost. Maps (100 results per SERP) and News cost $0.0006 Standard, $0.0012 Priority, $0.002 Live per SERP (pricing page, 2026-12-15).
 - AI Mode and News double cost when `calculate_rectangles` is on; Finance Explore doubles for local_market or world_markets news types.
 - Jobs charges only at task posting; task_get retrieval is free and results live 30 days. See [[cap-task-vs-live-execution]] and [[cap-queue-priority-cost-model]].
 
@@ -62,7 +62,7 @@ Maps and Local Finder drive [[play-local-seo-tracking]]; AI Mode and AI Overview
 - Events is English-only. Jobs has no Live variant. Mobile Maps caps at 20 results.
 - Autocomplete `relevance` populates only for chrome and chrome-omni clients.
 - Ads Search `date_from` cannot precede 2018-05-31; `advertiser_ids` max 25.
-- All verticals share the 2000 calls/min limit and the 700-char keyword cap.
+- All verticals share the 10000 calls/min limit and the 700-char keyword cap.
 
 ## Related
 - [[cap-serp-api]]

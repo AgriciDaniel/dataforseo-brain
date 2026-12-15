@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: labs
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, labs, market-analysis]
 related:
   - "[[cap-labs-keyword-research]]"
@@ -45,7 +45,7 @@ This Labs family shifts the unit of analysis from one keyword or domain to a who
 Category results carry `categories` (arrays of integer category ids) and the `metrics.<type>.*` block where `<type>` is `organic`, `paid`, `featured_snippet`, or `local_pack`, including `metrics.organic.count` and `metrics.organic.etv`. Keyword-bearing endpoints (top_searches, keywords_for_categories) add `keyword`, `keyword_info.search_volume`, `keyword_info.competition`, and `keyword_info.cpc`. Standard envelope fields `total_count`, `items_count`, `location_code`, and `language_code` accompany every result. The `categories` reference returns `category_code`, `category_name`, and `category_code_parent` for a roughly 3000-node hierarchy.
 
 ## Cost & method notes
-- All analysis endpoints are Live; per-request billing. The cost log shows `categories_for_domain` at $0.02 per request; the `categories` reference endpoint is free.
+- All analysis endpoints are Live; per-request billing. Most Labs endpoints cost $0.012 per task + $0.00012 per item; `domain_metrics_by_categories` costs $0.12 + $0.0012 per domain (pricing page, 2026-12-15). The `categories` reference endpoint is free.
 - `include_clickstream_data: true` doubles the request cost where supported.
 - Pre-indexed Labs data is cheaper than live [[cap-keywords-data-api]] or [[cap-serp-api]] calls; see [[dec-labs-vs-live-apis]].
 
@@ -55,7 +55,7 @@ Use this family to size a niche before committing to content. It feeds [[play-co
 ## Gotchas / limits
 - The category taxonomy is Google product/service categories only; there is no Amazon, Google Play, or App Store category set here.
 - `domain_metrics_by_categories` dates must be on or after 2020-10-01 and not in the future; it caps at 5 category codes.
-- 2000 API calls/min, max 30 simultaneous requests; data updates weekly and is pre-indexed, so treat category traffic as estimates.
+- 10000 API calls/min (raised from 2000 on 2026-10-19 per the DataForSEO updates feed), max 30 simultaneous requests; data updates weekly and is pre-indexed, so treat category traffic as estimates.
 - `offset` is valid only under 10000 results; use `offset_token` beyond that.
 - The `categories` reference is also published as a downloadable CSV with `category_code`, `category_name`, and `category_code_parent` columns, so you can resolve the parent-child hierarchy offline before issuing calls.
 - `keywords_for_categories` uses `category_intersection` to switch between AND (keywords in every listed category) and OR (any listed category) matching; the default is AND, which can return far fewer keywords than expected.

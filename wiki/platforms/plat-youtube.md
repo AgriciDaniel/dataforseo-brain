@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: serp
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, platform, serp, youtube, video]
 related:
   - "[[cap-serp-non-google-engines]]"
@@ -35,13 +35,13 @@ YouTube is treated by DataForSEO as a search engine in its own right under `serp
 ## Response / what you get back
 - `youtube_video`: `video_id`, `title`, `url`, `channel_name`, `views_count`, `duration_time_seconds`, `publication_date`, `is_live`, `is_shorts`.
 - `youtube_channel`: `channel_id`, `name`, `url`, `video_count`, `is_verified`, `description`.
-- Video Info item: `views_count`, `likes_count`, `comments_count`, `channel_subscribers_count` (displayed_count and count), `keywords`, `category`, `streaming_quality[]` (label, width, height, bitrate, fps, mime_type), `subtitles[]`. Cost is about $0.006 per request.
+- Video Info item: `views_count`, `likes_count`, `comments_count`, `channel_subscribers_count` (displayed_count and count), `keywords`, `category`, `streaming_quality[]` (label, width, height, bitrate, fps, mime_type), `subtitles[]`. Cost is $0.0018 Standard, $0.0036 Priority, $0.006 Live per request.
 - `youtube_comment`: `author_name`, `author_url`, `text`, `publication_date`, `likes_count`, `reply_count`.
 - `youtube_subtitles`: `text`, `start_time`, `end_time`, `duration_time`.
 
 ## Cost & method notes
 - All four endpoints offer Standard (POST then Task GET Advanced) and Live Advanced; Advanced is the only result format. See [[cap-task-vs-live-execution]].
-- Charged per request; Video Info is roughly $0.006 per call. See [[cap-queue-priority-cost-model]].
+- Charged per request; Video Info is $0.0018 Standard, $0.0036 Priority, $0.006 Live. See [[cap-queue-priority-cost-model]].
 - Video Info, Comments, and Subtitles run on `desktop` only and accept one task per call.
 
 ## When to use / how it fits
@@ -53,7 +53,7 @@ YouTube is treated by DataForSEO as a search engine in its own right under `serp
 ## Gotchas / limits
 - Organic results are counted in blocks, not flat results; `block_depth` controls volume.
 - `video_id` is mandatory for Info, Comments, and Subtitles, and those run desktop-only.
-- 2000 calls/min; one task per Info/Subtitles call. See [[cap-rate-limits-throughput]].
+- 10000 calls/min; one task per Info/Subtitles call. See [[cap-rate-limits-throughput]].
 - Subtitle translation depends on the original transcript being available; auto-captions vary by video.
 - `views_count`, `likes_count`, and `channel_subscribers_count` are point-in-time captures at request time, not a time series, so trend tracking requires repeated calls and your own storage.
 - `is_shorts` on organic items distinguishes Shorts from standard videos, which matters when analyzing a channel's format mix.

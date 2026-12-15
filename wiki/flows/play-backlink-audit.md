@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: backlinks
 status: stable
 created: 2026-06-26
-updated: 2026-07-08
+updated: 2026-12-15
 tags: [dataforseo, backlinks, audit]
 related:
   - "[[cap-backlinks-api]]"
@@ -53,7 +53,7 @@ A backlink audit pack: profile summary metrics, ranked referring-domain table, a
 - No Backlinks API subscription is required. Check `user_data` for balance and limits before running, not for access.
 - `include_subdomains`, `include_indirect_links`, and `exclude_internal_backlinks` all default to true and materially change counts; set them deliberately and keep them consistent across runs.
 - `rank_scale` defaults to `one_thousand`; switch to `one_hundred` if your reporting expects 0-100.
-- Rate ceiling is 2,000 calls/min and max 30 simultaneous Live requests; max 1,000 items per page and 1,000 targets per bulk call.
+- Rate ceiling is 10,000 calls/min and max 30 simultaneous Live requests; max 1,000 items per page and 1,000 targets per bulk call.
 - Spam score is DataForSEO's own metric, not Google's; treat it as a triage signal, not a verdict.
 
 ## Decisions in play

@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: platform
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, platform, execution]
 related:
  - "[[cap-platform-architecture]]"
@@ -39,7 +39,7 @@ Every applicable module exposes one or both of two execution modes. Standard (ta
 - Live returns `result` immediately; nothing is queued or stored.
 
 ## Cost & method notes
-Live costs roughly 3.3x Standard-Normal and ~1.65x Standard-High for the same SERP ($0.002 vs $0.0006 vs $0.0012 per Google SERP, 10 results). For bulk, Standard with High priority is explicitly recommended because it collects asynchronously instead of holding a persistent connection per request. Live-observed (2026-06-26): `serp/google/organic/live/advanced` = $0.002; Labs Live `keyword_ideas` = $0.0105. Cost detail lives in [[cap-queue-priority-cost-model]].
+Live costs roughly 3.3x Standard-Normal and ~1.65x Standard-High for the same SERP ($0.002 vs $0.0006 vs $0.0012 per Google SERP, 10 results). For bulk, Standard with High priority is explicitly recommended because it collects asynchronously instead of holding a persistent connection per request. Labs Live endpoints such as `keyword_ideas` cost $0.012 per task + $0.00012 per item (pricing page, 2026-12-15). Cost detail lives in [[cap-queue-priority-cost-model]].
 
 ## When to use / how it fits
 - Need instant/real-time results for a single query → Live. 

@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: labs
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, labs, competitor-research]
 related:
   - "[[cap-labs-keyword-research]]"
@@ -47,7 +47,7 @@ Where the keyword-research family expands a seed, the competitor family analyzes
 Domain metrics arrive under `metrics.organic.*` and `metrics.paid.*`, including `metrics.organic.count`, `metrics.organic.etv` (estimated traffic volume), and the position brackets `metrics.organic.pos_1` through `pos_91_100`. `full_domain_metrics` covers all of a domain's keywords. Per-keyword ranking detail comes through `ranked_serp_element` and `avg_position`. Intersection endpoints return `intersections` (count of shared keywords) and `intersection_result` (per-target SERP data), each keyword carrying `keyword_data.keyword_info` and `search_volume`.
 
 ## Cost & method notes
-- All endpoints are Live; per-request billing. The cost log shows serp_competitors, competitors_domain, ranked_keywords, domain_intersection, relevant_pages, subdomains, and keywords_for_site at $0.0105, and domain_rank_overview and bulk_traffic_estimation at $0.0101; the competitor historical endpoints (historical_rank_overview, historical_serps, historical_bulk_traffic_estimation) bill at the same per-request Labs tier.
+- All endpoints are Live; per-request billing. serp_competitors, competitors_domain, ranked_keywords, domain_intersection, relevant_pages, subdomains, keywords_for_site, domain_rank_overview and bulk_traffic_estimation cost $0.012 per task + $0.00012 per item; the historical endpoints cost more: historical_rank_overview and historical_bulk_traffic_estimation $0.12 + $0.0012 per item, historical_serps $0.00012 per SERP (pricing page, 2026-12-15).
 - `etv` is computed as the product of click-through rate and search volume; `clickstream_etv` is the clickstream-based alternative.
 - `include_clickstream_data: true` doubles the cost. See [[cap-queue-priority-cost-model]] and [[dec-labs-vs-live-apis]].
 
@@ -55,7 +55,7 @@ Domain metrics arrive under `metrics.organic.*` and `metrics.paid.*`, including 
 This is the spine of [[play-competitor-gap-analysis]] (domain intersection + ranked keywords + backlinks intersection + technologies) and supports [[play-content-strategy-brief]] and [[play-ecommerce-product-research]]. Pair domain intersection here with [[cap-backlinks-api]] intersection for a full gap picture, and route jobs via [[dec-which-api-for-which-job]].
 
 ## Gotchas / limits
-- 2000 API calls/min, max 30 simultaneous requests.
+- 10000 API calls/min (raised from 2000 on 2026-10-19 per the DataForSEO updates feed), max 30 simultaneous requests.
 - Historical rank/traffic series start October 1, 2020; clickstream data from May 2024; `historical_serps` covers a 12-month window with `keyword` up to 700 chars.
 - Amazon endpoints are limited to a handful of marketplaces; App Store and Google Play endpoints are US/English only.
 - Traffic and rank figures are estimates from a pre-indexed database, not measured analytics; treat them as directional, not exact.

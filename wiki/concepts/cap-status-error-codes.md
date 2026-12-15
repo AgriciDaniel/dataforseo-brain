@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: platform
 status: stable
 created: 2026-06-26
-updated: 2026-07-08
+updated: 2026-12-15
 tags: [dataforseo, platform, errors]
 related:
  - "[[cap-platform-architecture]]"
@@ -25,7 +25,7 @@ DataForSEO reports outcome at two layers: the HTTP response code and an internal
 - Success: 20000 "Ok." (request completed), 20100 "Task Created." (Standard task accepted).
 - Task management (40000-40006): 40000 multiple tasks not allowed, 40006 >100 tasks per POST.
 - Auth/verification (40100-40104): 40100 not authorized, 40102 no search results, 40103 task execution failed (resubmit), 40104 account verification required.
-- Payment/account (40200-40210): 40200 insufficient balance, 40202 rate limit (2000/min), 40203 daily cost limit, 40204 subscription required (legacy for Backlinks and LLM Mentions after 2026-07-01), 40207 IP not whitelisted, 40209 >30 simultaneous, 40210 insufficient funds.
+- Payment/account (40200-40210): 40200 insufficient balance, 40202 rate limit (10000/min), 40203 daily cost limit, 40204 subscription required (legacy for Backlinks and LLM Mentions after 2026-07-01), 40207 IP not whitelisted, 40209 >30 simultaneous, 40210 insufficient funds.
 - Not found (40400-40408): 40401 task doesn't exist, 40403 "Results Expired" (data older than one month), 40404 sandbox missing prepared data, 40408 target URL invalid/404.
 - Validation (40501-40506): 40501 invalid POST field, 40502 empty POST, 40503 invalid POST, 40506 unknown fields.
 - Task status (40601 "Task Handed", 40602 "Task in Queue").
@@ -53,7 +53,7 @@ Build your retry/error matrix from this note before shipping [[play-cost-optimiz
 - 40403 means results aged past the 30-day window - re-run the task. See [[cap-account-usage-userdata]].
 - Failed pingbacks/postbacks can be re-sent via the Webhook Resend endpoint. See [[cap-webhooks-pingback-postback]].
 
-- 40202 maps to the 2000 calls/min ceiling; 40209 to the 30-simultaneous cap. See [[cap-rate-limits-throughput]].
+- 40202 maps to the 10000 calls/min ceiling; 40209 to the 30-simultaneous cap. See [[cap-rate-limits-throughput]].
 - 40204 stays in the code catalog as "subscription required," but it is legacy for the historically gated Backlinks and LLM Mentions modules. A pay-as-you-go account no longer receives 40204 for those modules after the 2026-07-01 move; if it appears elsewhere, handle it as a product-specific access error. See [[cap-backlinks-api]] and [[cap-llm-mentions-visibility]].
 - 40505 ("Outdated location parameters") fails geo-targeted tasks; refresh from the helper endpoint. See [[cap-locations-languages-targeting]].
 - 40404 ("Sandbox missing prepared data") only occurs in the sandbox environment. See [[cap-sandbox-testing]].

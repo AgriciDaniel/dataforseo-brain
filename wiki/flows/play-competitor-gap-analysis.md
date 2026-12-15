@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: labs
 status: stable
 created: 2026-06-26
-updated: 2026-07-08
+updated: 2026-12-15
 tags: [dataforseo, labs, backlinks, competitive]
 related:
   - "[[cap-labs-competitor-research]]"
@@ -41,9 +41,9 @@ A team needs a competitive content/link roadmap: a market-entry plan, a quarterl
 7. Synthesize a roadmap: a prioritized keyword-gap list (volume x difficulty x intent) plus a ranked link-prospect list, both tied to the competitor pages that earn them.
 
 ## Cost & cadence
-- Labs competitive endpoints bill about $0.0105 per request (cost-log: `domain_intersection`, `ranked_keywords`, `competitors_domain`, `serp_competitors`, `relevant_pages` all $0.0105; `domain_rank_overview` $0.0101).
+- Labs competitive endpoints (`domain_intersection`, `ranked_keywords`, `competitors_domain`, `serp_competitors`, `relevant_pages`, `domain_rank_overview`) bill $0.012 per task + $0.00012 per item (pricing page, 2026-12-15).
 - Backlinks `domain_intersection` is Live-only and billed per request under pay-as-you-go; no Backlinks subscription is required as of 2026-07-01.
-- Domain Analytics `domain_technologies` bills about $0.01 per request (cost-log: $0.01); Whois overview is pricier at about $0.101.
+- Domain Analytics `domain_technologies` bills $0.012 per task; Whois overview is pricier at $0.12 per task + $0.0012 per domain (pricing page, 2026-12-15).
 - `include_clickstream_data: true` doubles Labs request cost; leave it off for gap work.
 - Cadence: full gap analysis quarterly; ranked-keyword refresh monthly (Labs updates weekly).
 
@@ -54,7 +54,7 @@ A competitive gap pack: keyword-gap table (competitor ranks, you do not), page-l
 - Labs returns pre-indexed estimates, not live SERPs; for a few high-stakes terms confirm against a live SERP query.
 - `domain_intersection` takes exactly two targets (`target1`, `target2`); to compare many competitors, run pairwise or use `competitors_domain` first.
 - Backlinks `domain_intersection` allows up to 20 targets and up to 10 `exclude_targets`; mind `intersection_mode` (`all` vs `partial`) which changes what counts as a gap.
-- Labs limits: max 1,000 results/page, 8 filters, 3 sort rules, 30 simultaneous requests, 2,000 calls/min.
+- Labs limits: max 1,000 results/page, 8 filters, 3 sort rules, 30 simultaneous requests, 10,000 calls/min.
 - Tech detection is best-effort fingerprinting and can miss server-side or obfuscated stacks.
 
 ## Decisions in play

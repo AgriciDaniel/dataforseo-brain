@@ -95,7 +95,7 @@
       "confidence": "high",
       "claims": [
         "20000 Ok / 20100 Task Created; 40xxx client and 50xxx server codes",
-        "Rate limit is 2000 calls/min, 30 simultaneous, <=100 tasks/POST, 120s live timeout"
+        "Rate limit is 10000 calls/min (checked 2026-12-15), 30 simultaneous, <=100 tasks/POST, 120s live timeout"
       ]
     },
     {
@@ -139,7 +139,7 @@
       "confidence": "high",
       "claims": [
         "Labs serves pre-indexed keyword, competitor, and market data via Live POST",
-        "Labs is the cheapest data tier (~$0.01/task observed live 2026-06-26)"
+        "Labs is the cheapest data tier ($0.012 per task + $0.00012 per item, pricing page 2026-12-15)"
       ]
     },
     {
@@ -184,7 +184,7 @@
       "confidence": "high",
       "claims": [
         "OnPage runs a task-based crawl plus instant_pages and Lighthouse",
-        "instant_pages is the cheapest single-page audit (~$0.0001 live)"
+        "instant_pages is the cheapest single-page audit ($0.00015, pricing page 2026-12-15)"
       ]
     },
     {

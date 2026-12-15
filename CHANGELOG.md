@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Corrected prices to DataForSEO's current list prices and the account rate limit to 10,000 API calls a minute (checked on dataforseo.com and docs.dataforseo.com, 2026-12-15). The recorded test costs from 2026-06-26 stay as history.
+- README: removed the outdated note about separate Backlinks and LLM Mentions subscriptions and corrected the note count to 71.
 - Removed the vendor comparison material: the DataForSEO vs other vendors decision page, the when-not-to-use page, the competitor entity notes and the competitor positioning table in `references/market-research.md`.
 - Reworded the remaining notes to describe DataForSEO on its own terms (about 1.96T live backlinks, pay-as-you-go pricing) and dropped third-party price comparisons.
 - Updated the index, folder maps, Home hub, platform map canvas, page registry and README counts (5 entity notes, 5 decision notes, 71 notes).

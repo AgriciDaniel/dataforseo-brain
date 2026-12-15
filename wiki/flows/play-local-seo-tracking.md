@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: business-data
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, serp, business-data, local]
 related:
   - "[[cap-serp-google-verticals]]"
@@ -40,8 +40,8 @@ A multi-location business (or a local-pack target) needs ranking visibility: a "
 7. Roll up: build a location x keyword grid of pack position plus rating/review velocity for each storefront.
 
 ## Cost & cadence
-- SERP local verticals bill like SERP: the cost-log shows `serp/google/maps/live/advanced` at $0.002 per call; Local Finder is billed per SERP (up to 20 desktop / 10 mobile) with extra results charged more, and `priority: 2` costs more.
-- Business Data Google endpoints charge only for setting a task, with results free to re-collect for 30 days; `business_listings/search/live` shows $0.0103 in the cost-log as a reference point.
+- SERP local verticals bill like SERP: `serp/google/maps/live/advanced` is $0.002 per call; Local Finder is billed per SERP (up to 20 desktop / 10 mobile) with extra results charged more, and `priority: 2` costs more.
+- Business Data Google endpoints charge only for setting a task, with results free to re-collect for 30 days; `business_listings/search/live` costs $0.012 per task + $0.00036 per item (pricing page, 2026-12-15).
 - Cadence: pack ranks weekly per location; reviews daily or weekly to keep the stream fresh; profile updates monitored continuously.
 
 ## Output

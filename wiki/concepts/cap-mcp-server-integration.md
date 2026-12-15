@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: platform
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, mcp, integration]
 related:
   - "[[ent-dataforseo-mcp-server]]"
@@ -59,7 +59,7 @@ Choose MCP for agent-native prototyping and interactive runtimes (Claude Code, C
 - Default loads all modules and hundreds of tools, drowning the agent's context; always set ENABLED_MODULES.
 - MCP suits interactive sessions; many MCP paths assume a per-user session and lack a clean static-credential server-to-server option, where REST is stronger.
 - Streamable HTTP transport does not work with Claude Desktop; use stdio there.
-- The same 2000 calls/min and per-endpoint limits in [[cap-rate-limits-throughput]] apply, since MCP is a thin wrapper over the same APIs.
+- The same 10000 calls/min and per-endpoint limits in [[cap-rate-limits-throughput]] apply, since MCP is a thin wrapper over the same APIs.
 
 ## Related
 - [[ent-dataforseo-mcp-server]]

@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: ai-optimization
 status: stable
 created: 2026-06-26
-updated: 2026-07-08
+updated: 2026-12-15
 tags: [dataforseo, ai-optimization, llm]
 related:
   - "[[cap-llm-mentions-visibility]]"
@@ -45,14 +45,14 @@ The AI Optimization API is DataForSEO's interface to the generative-search era. 
 LLM Responses returns `model_name`, `input_tokens`, `output_tokens`, `reasoning_tokens`, `web_search`, `money_spent` (the third-party model's token charge, passed through), `items[]` (reasoning and message objects, each with `sections[]` of type/text and optional `annotations[]` of web sources with title and url), and `fan_out_queries[]`. LLM Scraper returns `markdown`, `sources[]`, `search_results[]`, typed items (e.g. `gemini_text`, `gemini_table`, `gemini_images`, `gemini_source`), and `brand_entities[]`. AI Keyword Data returns `ai_search_volume` and `ai_monthly_searches[]`.
 
 ## Cost & method notes
-- Pricing combines DataForSEO's per-task cost with the model's pass-through `money_spent`. LLM Responses Live is $0.0006/task plus token charges; the Standard queue is $0.0002 plus a $0.01 refundable prepayment per task (auto-refunded down to the actual LLM cost, settling in up to ~72h) per the live pricing page, which is authoritative over the older raw-note $0.0006 Standard figure. LLM Scraper (ChatGPT and Gemini only) is $0.0012/page Standard, $0.0024 Priority, $0.004 Live (treat as approximate where the pricing page is unreachable). AI Keyword Data is $0.01/task plus $0.0001/keyword.
-- In the cost log, AI Keyword Data search_volume ran $0.0101. See [[cap-queue-priority-cost-model]] and [[cap-task-vs-live-execution]].
+- Pricing combines DataForSEO's per-task cost with the model's pass-through `money_spent`. LLM Responses Live is $0.0006/task plus token charges; the Standard queue is $0.0002 plus a $0.01 refundable prepayment per task (auto-refunded down to the actual LLM cost, settling in up to ~72h) per the live pricing page, which is authoritative over the older raw-note $0.0006 Standard figure. LLM Scraper (ChatGPT and Gemini only) is $0.0012 per result Standard, $0.0024 Priority, $0.004 Live (pricing page, 2026-12-15). AI Keyword Data is $0.01/task plus $0.0001/keyword.
+- AI Keyword Data search_volume costs $0.01 per task + $0.0001 per keyword. See [[cap-queue-priority-cost-model]] and [[cap-task-vs-live-execution]].
 
 ## When to use / how it fits
 Use LLM Responses to A/B what models say about your brand vs competitors, LLM Scraper as the budget option for real consumer answers with brand detection, and AI Keyword Data to find rising AI-phrased queries. This API powers [[play-ai-visibility-tracking]] and underpins [[cap-geo-ai-search-optimization]]. The models behind it are profiled in [[ent-llm-model-providers]] and the answer surfaces in [[plat-ai-assistants]]. Route by job in [[dec-which-api-for-which-job]].
 
 ## Gotchas / limits
-- Execution time is up to 120 seconds per task; 30 concurrent Live tasks per account per platform; 2000 calls/min; one task per Live call.
+- Execution time is up to 120 seconds per task; 30 concurrent Live tasks per account per platform; 10000 calls/min; one task per Live call.
 - `annotations` can return empty even when `web_search` is true; some ChatGPT models (o3-mini, o1, o1-pro) do not support web_search.
 - Perplexity Sonar models use web_search by default and are Live-only.
 - `money_spent` is variable and stacks on top of the base task cost, so budget for both.

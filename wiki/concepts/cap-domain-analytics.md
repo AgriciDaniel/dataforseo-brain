@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: domain-analytics
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-15
 tags: [dataforseo, domain-analytics, technographics]
 related:
   - "[[cap-backlinks-api]]"
@@ -46,8 +46,8 @@ Whois (`/v3/domain_analytics/whois/`):
 domain_technologies returns a `domain_technology_item` with `domain`, `title`, `description`, `meta_keywords`, `domain_rank`, `last_visited`, `country_iso_code`, `language_code`, `content_language_code`, `phone_numbers`, `emails`, `social_graph_urls`, and the nested `technologies` object (for example web_development.javascript_libraries = jQuery, servers.cdn = Cloudflare, servers.databases = MySQL). Whois overview items carry `created_datetime`, `changed_datetime`, `expiration_datetime`, `first_seen`, `epp_status_codes`, `tld`, `registered`, `registrar`, plus a `metrics` object (organic/paid pos_1, pos_2_3, etv, count, estimated_paid_traffic_cost) and a `backlinks_info` object (referring_domains, dofollow, backlinks, time_update).
 
 ## Cost & method notes
-- Both sub-APIs are Live-only and charged per request. In the cost log, domain_technologies ran $0.01 and whois overview ran $0.101 (Whois is markedly pricier because of the backlink and SERP enrichment).
-- Up to 2000 requests/min, one task at a time. See [[cap-queue-priority-cost-model]] and [[cap-task-vs-live-execution]].
+- Both sub-APIs are Live-only and charged per request. domain_technologies costs $0.012 per task and whois overview $0.12 per task + $0.0012 per item (Whois is markedly pricier because of the backlink and SERP enrichment) (pricing page, 2026-12-15).
+- Up to 10000 requests/min (raised from 2000 on 2026-10-19 per the DataForSEO updates feed), one task at a time. See [[cap-queue-priority-cost-model]] and [[cap-task-vs-live-execution]].
 
 ## When to use / how it fits
 Domain Analytics powers the technographic and ownership legs of [[play-competitor-gap-analysis]]: detect a competitor's CMS, CDN, and analytics, find all domains running a given technology for lead lists, and use Whois to filter domains by registration age, registrar, and traffic. The crawl-based sourcing is described in [[cap-data-collection-methodology]], and the backlink metrics that enrich Whois come from the index behind [[cap-backlinks-api]]. Route by job in [[dec-which-api-for-which-job]]; for pre-indexed alternatives see [[cap-databases]].
