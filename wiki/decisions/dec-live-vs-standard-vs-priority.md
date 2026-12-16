@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: platform
 status: stable
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-16
 tags: [dataforseo, decision, cost, latency]
 related:
   - "[[cap-task-vs-live-execution]]"
@@ -21,11 +21,13 @@ related:
 DataForSEO offers two execution methods and, within Standard, two priority levels. Live is synchronous (results in the same request); Standard is asynchronous (`task_post` → `tasks_ready`/webhook → `task_get`). The choice trades latency for cost and is the dominant variable in any spend model. Mechanics are detailed in [[cap-task-vs-live-execution]] and [[cap-queue-priority-cost-model]].
 
 ## The matrix (official Google Organic, base 10 results)
-| Mode / Priority | Price per SERP | Per 1M SERPs | Turnaround |
+Each pair shows the price through 20 December 2026 and the default from 21 December 2026. See [[cap-serp-api]].
+
+| Mode / Priority | Price per task | Per 1M tasks | Turnaround |
 |---|---|---|---|
-| Standard, Normal (priority 1) | $0.0006 | $600 | ~5 min |
-| Standard, High (priority 2) | $0.0012 | $1,200 | ~1 min |
-| Live | $0.002 | $2,000 | ~6 sec |
+| Standard, Normal (priority 1) | $0.0006 / $0.0012 | $600 / $1,200 | ~5 min |
+| Standard, High (priority 2) | $0.0012 / $0.0024 | $1,200 / $2,400 | ~1 min |
+| Live | $0.002 / $0.004 | $2,000 / $4,000 | ~6 sec |
 
 Net: Live costs ~3.3x Standard-Normal; High priority is ~2x Normal.
 
@@ -52,8 +54,8 @@ Net: Live costs ~3.3x Standard-Normal; High priority is ~2x Normal.
 - On SERP endpoints, raising `depth` adds one base price per extra 10 results, independent of mode.
 
 ## Worked sizing
-- 10,000 SERPs, not time-critical: Standard Normal ~$6 vs Live ~$20 - prefer Standard.
-- 10,000 SERPs needed within the hour: Standard High (~1 min turnaround, ~$12) beats holding 10,000 open Live connections.
+- For 10,000 top 10 checks, Standard Normal costs $6 and Live $20 through 20 December 2026. From 21 December 2026 budget $12 and $40 by default.
+- For the same batch on Standard High, budget $12 through 20 December 2026 and $24 by default from 21 December 2026.
 - A single per-user lookup in a UI: Live is correct despite the premium, because latency is the product.
 
 ## Collection cadence

@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: labs
 status: stable
 created: 2026-06-26
-updated: 2026-12-15
+updated: 2026-12-16
 tags: [dataforseo, decision, labs, databases, cost]
 related:
   - "[[cap-labs-keyword-research]]"
@@ -24,7 +24,7 @@ DataForSEO can answer many questions two ways: from a pre-computed database (Dat
 | Dimension | Labs / Databases | Live SERP / Keywords |
 |---|---|---|
 | Freshness | Pre-indexed; updated on cycles, not last-minute | Real-time scrape / live call |
-| Cost | $0.012/task + $0.00012/item (Labs) | SERP $0.002 live; Google Ads SV $0.09 live, $0.06 Standard |
+| Cost | $0.012/task + $0.00012/item (Labs) | Google Organic Live (10 results) costs $0.002 through 20 December 2026 and $0.004 by default from 21 December 2026. See [[cap-serp-api]]. Google Ads SV $0.09 live, $0.06 Standard |
 | Method | Labs is Live-POST-only against a DB | SERP/Keywords support Live + Standard |
 | Best for | ideas, difficulty, intent, competitors, historical, bulk | current rankings, fresh volume, AI Overviews |
 

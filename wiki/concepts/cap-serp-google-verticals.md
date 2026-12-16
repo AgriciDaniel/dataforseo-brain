@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: serp
 status: stable
 created: 2026-06-26
-updated: 2026-12-15
+updated: 2026-12-16
 tags: [dataforseo, serp, google]
 related:
   - "[[cap-serp-api]]"
@@ -21,7 +21,7 @@ related:
 Google exposes far more than ten blue links. The SERP API mirrors that with dedicated vertical endpoints, each under `/v3/serp/google/{vertical}/{method}`. They share the standard envelope but return vertical-specific element types and parameters. These verticals are how you capture local packs, news cycles, image carousels, job listings, ad transparency data, finance tickers, and the new generative surfaces (AI Mode and AI Overview) as structured data. This note routes the Google surfaces; see [[cap-serp-api]] for the shared mechanics and [[cap-serp-non-google-engines]] for other engines.
 
 ## What it covers
-- **Google AI Mode** (`/serp/google/ai_mode/`, launched 2025-07-01): AI-generated overview content with markdown, `ai_overview_reference` source citations, and `ai_overview_shopping` product listings. Advanced and HTML only (no regular). Priced as a separate engine at ~2x standard SERP: $0.0012 Standard / $0.0024 Priority / $0.004 Live per request.
+- **Google AI Mode** (`/serp/google/ai_mode/`, launched 2025-07-01): AI-generated overview content with markdown, `ai_overview_reference` source citations, and `ai_overview_shopping` product listings. Advanced and HTML only (no regular). AI Mode rates stay unchanged when [[cap-serp-api]] changes on 21 December 2026. Prices are $0.0012 Standard / $0.0024 Priority / $0.004 Live per request.
 - **Google AI Overview**: captured inline on Google Organic via SERP Advanced `load_async_ai_overview: true` (+1 base price) and as `ai_overview` element types.
 - **Google Maps** (`/serp/google/maps/`): up to 100 `maps_search` listings (depth max 700; mobile returns 20) with `rating`, `rating_distribution`, `address_info`, `place_id`, `work_hours`, `latitude`/`longitude`, `is_claimed`.
 - **Google Local Finder** (`/serp/google/local_finder/`): `local_pack` businesses, default 20 desktop / 10 mobile, with `min_rating` and `time_filter` (open_now) filters and `cid`.

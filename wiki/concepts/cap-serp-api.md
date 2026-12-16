@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: serp
 status: stable
 created: 2026-06-26
-updated: 2026-12-15
+updated: 2026-12-16
 tags: [dataforseo, serp, api-hub]
 related:
   - "[[cap-serp-google-verticals]]"
@@ -53,7 +53,12 @@ These two endpoints operate on the result of an earlier SERP task rather than on
 The envelope carries `version, status_code, status_message, time, cost, tasks_count, tasks_error` and a `tasks[]` array. Each task holds `id`, status fields, `cost`, `result_count`, `path`, echoed `data`, and `result[]`. Each result reports `keyword`, `type`, `se_domain`, `check_url`, `datetime`, `item_types`, `se_results_count`, `items_count`, and `items[]`. Organic items carry `rank_group`, `rank_absolute`, `position`, `domain`, `title`, `url`, `description`, plus optional `rating`, `price`, `links`, and `rectangle` (pixel box).
 
 ## Cost & method notes
-- Base charge is per SERP request covering up to 10 results; `depth` above 10 can add cost when the engine returns more. Google Organic costs $0.0006 Standard, $0.0012 Priority, $0.002 Live per SERP of 10 results; each extra 10 results of `depth` adds one base price (pricing page, 2026-12-15).
+For 10 Google Organic results, Standard Normal, Standard High and Live cost $0.0006, $0.0012 and $0.002 through 20 December 2026. From 21 December 2026 the defaults are $0.0012, $0.0024 and $0.004 respectively.
+
+From 21 December 2026, only Google Organic turns on `resolve_poisoned_results` by default. Every task pays for one extra page of 10 results, even when the results are clean. Each additional 10 results of depth costs one base page. Live at depth 100 goes from $0.02 to $0.022 (10% more).
+
+Send `"resolve_poisoned_results": false` to keep the old price. DataForSEO recommends leaving it on for rank tracking because Google can show other sites in poisoned results. Bing, YouTube, Yahoo, Baidu, Maps, Local Finder, News, Images and all other APIs keep their rates. Source for this change: DataForSEO customer notices of 25 November and 7 December 2026.
+
 - Standard (POST -> Tasks Ready -> Task GET) is cheaper than Live (instant, no GET round trip). See [[cap-task-vs-live-execution]] and [[cap-queue-priority-cost-model]].
 - Priority is 1 (normal) or 2 (high, costs more).
 - Add-ons stack: special operators 5x, async AI Overview +1 base price, pixel rectangles +1 base price, PAA clicks +$0.00015/click.

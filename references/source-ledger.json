@@ -22,6 +22,19 @@
       "api-docs"
     ]
   },
+  "customer_notices": {
+    "id": "dfs-customer-notices-2026",
+    "title": "DataForSEO customer emails of 25 November and 7 December 2026",
+    "type": "primary",
+    "source_type": "primary",
+    "reviewed": "2026-12-16",
+    "version": "v3",
+    "confidence": "high",
+    "claims": [
+      "For 10 Google Organic results, Standard Normal, Standard High and Live cost $0.0006, $0.0012 and $0.002 through 20 December 2026. From 21 December 2026 the defaults are $0.0012, $0.0024 and $0.004 respectively.",
+      "AI Keyword Search Volume costs $0.01 per task plus $0.0001 per keyword through 12 January 2027. From 13 January 2027 it costs $0.02 per task plus $0.0002 per keyword."
+    ]
+  },
   "sources": [
     {
       "id": "dfs-v3-docs",

@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: ai-optimization
 status: stable
 created: 2026-06-26
-updated: 2026-12-15
+updated: 2026-12-16
 tags: [dataforseo, ai-optimization, geo]
 related:
   - "[[cap-llm-mentions-visibility]]"
@@ -42,7 +42,7 @@ A brand wants to know how it shows up in AI answers: a GEO program launch, a com
 
 ## Cost & cadence
 - LLM Mentions is Live-only and pay-as-you-go, priced about $0.10/request + $0.001/row, roughly $1.10 per 1,000 rows; turnaround about 2 seconds. It returned `40204` through 2026-06-26, then the subscription and activation step were removed on 2026-07-01. A 2026-07-08 re-probe of `/v3/ai_optimization/llm_mentions/search/live` returned `20000 Ok` with real data; fixture: `.raw/sources/dataforseo-research/ai-optimization/fixtures/llm-mentions-search.json`.
-- LLM Responses bills DataForSEO's per-task cost (about $0.0006/task) plus a pass-through `money_spent` for the underlying model tokens. AI Keyword Data bills $0.01 per task + $0.0001 per keyword.
+- LLM Responses bills DataForSEO's per-task cost (about $0.0006/task) plus a pass-through `money_spent` for the underlying model tokens. AI Keyword Search Volume costs $0.01 per task plus $0.0001 per keyword through 12 January 2027. From 13 January 2027 it costs $0.02 per task plus $0.0002 per keyword. See [[cap-ai-optimization-api]].
 - Cadence: mentions/aggregates weekly or monthly (the data has churn but stable patterns); live prompt sampling weekly across the model set.
 
 ## Output
