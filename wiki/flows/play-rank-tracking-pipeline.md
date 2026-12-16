@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: serp
 status: stable
 created: 2026-06-26
-updated: 2026-12-15
+updated: 2026-12-16
 tags: [dataforseo, serp, rank-tracking]
 related:
   - "[[cap-serp-api]]"
@@ -41,9 +41,9 @@ A defined tracking set is created or refreshed: each row is a `keyword` plus a `
 8. Poll `user_data` sparingly (limit 6/min) to watch `money.balance` and avoid the daily cost cap (error 40203).
 
 ## Cost & cadence
-- SERP Google Organic pricing (base 10 results): Standard Normal $0.0006/SERP, Standard High $0.0012/SERP, Live $0.002/SERP.
+- For 10 Google Organic results, Standard Normal, Standard High and Live cost $0.0006, $0.0012 and $0.002 through 20 December 2026. From 21 December 2026 the defaults are $0.0012, $0.0024 and $0.004 respectively. See [[cap-serp-api]].
 - Raising `depth` above the default 10 increases cost (one base price per extra 10 results); keep `depth` at 10 unless you genuinely track deep positions.
-- 1,000 keywords daily at Standard Normal is about $0.60/day ($18/month); at Live it is about $2/day. The Standard delta is the single biggest lever, so reserve Live for ad-hoc spot checks.
+- For 1,000 daily checks, Standard Normal costs $0.60/day ($18 for 30 days) and Live $2/day through 20 December 2026. From 21 December 2026 budget $1.20/day ($36 for 30 days) or $4/day Live by default.
 - Cadence: daily for priority terms, weekly for the long tail. Standard Normal turnaround is roughly 5 minutes, High about 1 minute, Live about 2-6 seconds.
 
 ## Output

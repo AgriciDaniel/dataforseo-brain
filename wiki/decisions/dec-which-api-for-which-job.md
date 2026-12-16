@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: platform
 status: stable
 created: 2026-06-26
-updated: 2026-12-15
+updated: 2026-12-16
 tags: [dataforseo, decision, routing, module-map]
 related:
   - "[[cap-platform-architecture]]"
@@ -23,7 +23,7 @@ DataForSEO exposes 12 modules under one v3 envelope ([[cap-platform-architecture
 ## Decision table (job → module / endpoint)
 | Job to be done | Module / endpoint | Why this one |
 |---|---|---|
-| Read a live ranking SERP for a keyword | SERP API `/v3/serp/google/organic/live/advanced` | Fresh, full structured parse; ~$0.002/live SERP ([[cap-serp-api]]) |
+| Read a live ranking SERP for a keyword | SERP API `/v3/serp/google/organic/live/advanced` | Fresh, full structured parse; Google Organic Live (10 results) costs $0.002 through 20 December 2026 and $0.004 by default from 21 December 2026. See [[cap-serp-api]]. |
 | Track AI Overview / AI Mode presence | SERP API `ai_overview` element + `/v3/serp/google/ai_mode` | Dedicated AI-search surfaces ([[cap-serp-google-verticals]]) |
 | Get raw search volume / CPC | Keywords Data `/v3/keywords_data/google_ads/search_volume/live` | Google Ads lineage; $0.09/call Live, $0.06 Standard ([[cap-keywords-data-api]]) |
 | Find keyword ideas/suggestions/related | Labs `/v3/dataforseo_labs/google/keyword_ideas/live` (and suggestions, related) | Pre-indexed, $0.012 + $0.00012 per item ([[cap-labs-keyword-research]]) |

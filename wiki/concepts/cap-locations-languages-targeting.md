@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: platform
 status: stable
 created: 2026-06-26
-updated: 2026-12-15
+updated: 2026-12-16
 tags: [dataforseo, platform, targeting]
 related:
  - "[[cap-serp-api]]"
@@ -37,7 +37,7 @@ Search results depend on where and how a query is run, so most DataForSEO endpoi
 ## Response / what you get back
 - Helper endpoints return the catalog of supported `location_code`/`location_name` and `language_code` values per API.
 - Result items echo the resolved location and language so you can confirm the market that was queried.
-- Live-observed: SERP and keyword calls in `_cost-log.json` run with explicit location/language targeting (e.g. Google organic, Maps, News, Images, $0.002 per SERP Live).
+- Live-observed: SERP and keyword calls in `_cost-log.json` run with explicit location/language targeting (e.g. Google organic, Maps, News, Images). Google Organic Live (10 results) costs $0.002 through 20 December 2026 and $0.004 by default from 21 December 2026. See [[cap-serp-api]].
 
 ## Cost & method notes
 Targeting parameters do not themselves add cost, but using a stale/invalid location triggers status 40505 ("Outdated location parameters used") and the task fails (no charge). Maps/Local Finder coordinate targeting drives local-pack pipelines. Database pricing depends on the location parameters chosen. See [[cap-queue-priority-cost-model]] and [[cap-databases]].

@@ -36,7 +36,7 @@ deprecation notes, and confidence.
 |---|---|---|---:|---|
 | DataForSEO Labs (most live endpoints) | 0.012 per task + 0.00012 per item | https://dataforseo.com/pricing/dataforseo-labs/dataforseo-google-api | 2026-12-15 | high |
 | Labs search_intent | 0.012 per task + 0.00012 per keyword | https://dataforseo.com/pricing/dataforseo-labs/dataforseo-google-api | 2026-12-15 | high |
-| SERP Google/Bing organic Live Advanced (depth 10) | 0.002 per SERP | https://dataforseo.com/pricing/serp/google-organic-serp-api | 2026-12-15 | high |
+| Google and Bing Organic Live Advanced (depth 10) | Bing stays at $0.002. Google Organic Live (10 results) costs $0.002 through 20 December 2026 and $0.004 by default from 21 December 2026. | DataForSEO customer notices (25 November and 7 December 2026) | 2026-12-16 | high |
 | Keywords Data Google Ads (search_volume / keywords_for_site) | 0.06 Standard, 0.09 Live per task | https://dataforseo.com/pricing/keywords-data/google-ads | 2026-12-15 | high |
 | Keywords Data clickstream search volume | 0.18 per task | https://dataforseo.com/pricing/keywords-data/clickstream-api-pricing | 2026-12-15 | high |
 | Domain Analytics whois overview | 0.12 per task + 0.0012 per domain | https://dataforseo.com/pricing/domain-analytics-api/domain-analytics-whois-api | 2026-12-15 | high |

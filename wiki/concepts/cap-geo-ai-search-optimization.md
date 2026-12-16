@@ -5,7 +5,7 @@ domain: dataforseo
 subdomain: ai-optimization
 status: stable
 created: 2026-06-26
-updated: 2026-12-15
+updated: 2026-12-16
 tags: [dataforseo, geo, ai-optimization]
 related:
   - "[[cap-llm-mentions-visibility]]"
@@ -45,7 +45,7 @@ GEO produces a small set of standard metrics:
 - **Source mix**: roughly 85% of brand mentions come from third-party pages, so earned and UGC sources (the `sources_domain[]` view) must be tracked, not just the owned site.
 
 ## Cost & method notes
-- GEO with DataForSEO is pay-as-you-go infrastructure: LLM Mentions $0.10/request + $0.001/row, about $1.10 per 1,000 rows and no monthly minimum since 2026-07-01; LLM Responses Live $0.0006/task plus model token charges (Standard $0.0002 + $0.01 refundable prepayment), LLM Scraper $0.0012 Standard / $0.0024 Priority / $0.004 Live per result (ChatGPT and Gemini only), AI Keyword Data $0.01/task + $0.0001/keyword (pricing page, 2026-12-15). See [[cap-queue-priority-cost-model]].
+- GEO with DataForSEO is pay-as-you-go infrastructure: LLM Mentions $0.10/request + $0.001/row, about $1.10 per 1,000 rows and no monthly minimum since 2026-07-01; LLM Responses Live $0.0006/task plus model token charges (Standard $0.0002 + $0.01 refundable prepayment), LLM Scraper $0.0012 Standard / $0.0024 Priority / $0.004 Live per result (ChatGPT and Gemini only), AI Keyword Search Volume costs $0.01 per task plus $0.0001 per keyword through 12 January 2027. From 13 January 2027 it costs $0.02 per task plus $0.0002 per keyword. See [[cap-ai-optimization-api]]. See [[cap-queue-priority-cost-model]].
 - DataForSEO is fully programmable raw data: you supply the prompt design, scoring logic, and dashboards.
 
 ## When to use / how it fits
