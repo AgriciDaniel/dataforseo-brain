@@ -2,6 +2,16 @@
 
 <img src="assets/dataforseo-hero.png" alt="DataForSEO Brain - a source-cited operating memory for the DataForSEO v3 API" width="860">
 
+<!-- partner:dataforseo start -->
+<p align="center"><br />
+  <a href="https://l.dataforseo.com/4wk8EMo"><picture>
+    <source media="(max-width: 540px)" srcset=".github/partner/dataforseo-card-phone.svg" />
+    <img src=".github/partner/dataforseo-card.svg" width="1200" alt="DataForSEO, official SEO data partner, paid partnership. The SEO data API that DataForSEO Brain explains. Pay as you go. Get API key." />
+  </picture></a><br />
+  <sub>Paid partnership with DataForSEO</sub>
+</p>
+<!-- partner:dataforseo end -->
+
 [![Live docs](https://img.shields.io/badge/docs-live%20site-3b82f6)](https://agricidaniel.github.io/dataforseo-brain/)
 [![Watch on YouTube](https://img.shields.io/badge/▶%20watch-on%20YouTube-red?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=svD6nQNQDMM)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
